@@ -46,15 +46,23 @@ campaign. Read LinkedIn's total as tagged visits plus untagged `linkedin.com` re
 
 ### `utm_source` — closed vocabulary
 
-| Value        | Where                                                       |
-| ------------ | ----------------------------------------------------------- |
-| `linkedin`   | LinkedIn posts, comments, and the LinkedIn profile itself   |
-| `devto`      | dev.to articles and TIL posts                               |
-| `medium`     | Medium articles, including imports of a post from this site |
-| `reddit`     | Reddit posts and comments                                   |
-| `x`          | X / Twitter posts and threads                               |
-| `github`     | GitHub profile README, repo READMEs, issue and PR comments  |
-| `newsletter` | any email newsletter placement                              |
+| Value        | Where                                                                               |
+| ------------ | ----------------------------------------------------------------------------------- |
+| `linkedin`   | LinkedIn posts, comments, and the LinkedIn profile itself                           |
+| `devto`      | dev.to articles and TIL posts                                                       |
+| `medium`     | Medium articles, including imports of a post from this site                         |
+| `reddit`     | Reddit posts and comments                                                           |
+| `x`          | X / Twitter posts and threads                                                       |
+| `github`     | GitHub profile README, repo READMEs, issue and PR comments                          |
+| `newsletter` | any email newsletter placement                                                      |
+| `blog`       | this site's own posts, linking the project dashboard (always `utm_medium=referral`) |
+
+`blog` is for links from this site's posts into the project dashboard,
+`explore.us-presidential-election-center.org`, which shares this site's Umami website. Such a
+link sits in a post that stays up, so its medium is `referral`, and its campaign is the slug of
+the post it sits in. What else links into the dashboard need (linking a page's current
+address, a campaign for a placement tied to no post) is in the analysis repo's
+[`docs/utm-links.md`](https://github.com/frederick-douglas-pearce/us-presidential-vote-analysis/blob/main/docs/utm-links.md).
 
 The vocabulary is closed on purpose. Two spellings of the same platform (`dev.to` and
 `devto`, `twitter` and `x`) split one channel into two rows in the dashboard, and nothing
@@ -154,7 +162,8 @@ projects** — so this site's vocabulary must not be baked into it, or one proje
 taxonomy leaks into every other repo the agent serves.
 
 The consequence for anyone driving that agent: **the delegation prompt must point at this
-file by path.** See the "Marketing and social drafts" section of `CLAUDE.md`.
+file by path.** A delegation that may link the dashboard also names the analysis repo's
+`docs/utm-links.md`. See the "Marketing and social drafts" section of `CLAUDE.md`.
 
 ## Verifying a tag landed
 
