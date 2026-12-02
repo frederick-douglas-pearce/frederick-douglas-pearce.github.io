@@ -46,20 +46,20 @@ campaign. Read LinkedIn's total as tagged visits plus untagged `linkedin.com` re
 
 ### `utm_source` — closed vocabulary
 
-| Value        | Where                                                                               |
-| ------------ | ----------------------------------------------------------------------------------- |
-| `linkedin`   | LinkedIn posts, comments, and the LinkedIn profile itself                           |
-| `devto`      | dev.to articles and TIL posts                                                       |
-| `medium`     | Medium articles, including imports of a post from this site                         |
-| `reddit`     | Reddit posts and comments                                                           |
-| `x`          | X / Twitter posts and threads                                                       |
-| `github`     | GitHub profile README, repo READMEs, issue and PR comments                          |
-| `newsletter` | any email newsletter placement                                                      |
-| `blog`       | this site's own posts, linking the project dashboard (always `utm_medium=referral`) |
+| Value        | Where                                                                           |
+| ------------ | ------------------------------------------------------------------------------- |
+| `linkedin`   | LinkedIn posts, comments, and the LinkedIn profile itself                       |
+| `devto`      | dev.to articles and TIL posts                                                   |
+| `medium`     | Medium articles, including imports of a post from this site                     |
+| `reddit`     | Reddit posts and comments                                                       |
+| `x`          | X / Twitter posts and threads                                                   |
+| `github`     | GitHub profile README, repo READMEs, issue and PR comments                      |
+| `newsletter` | any email newsletter placement                                                  |
+| `blog`       | this site's own posts, linking the project dashboard (with `utm_medium=social`) |
 
 `blog` is for links from this site's posts into the project dashboard,
 `explore.us-presidential-election-center.org`, which shares this site's Umami website. Such a
-link sits in a post that stays up, so its medium is `referral`, and its campaign is the slug of
+link is in a post, so its medium is `social`, as for any post, and its campaign is the slug of
 the post it sits in. What else links into the dashboard need (linking a page's current
 address, a campaign for a placement tied to no post) is in the analysis repo's
 [`docs/utm-links.md`](https://github.com/frederick-douglas-pearce/us-presidential-vote-analysis/blob/main/docs/utm-links.md).
@@ -150,7 +150,9 @@ https://frederick-douglas-pearce.github.io/?utm_source=github&utm_medium=referra
 - All values are **lowercase**. Umami treats `LinkedIn` and `linkedin` as two values.
 - Order the parameters `source`, `medium`, `campaign`, `content`. Order is not
   semantically meaningful, but a consistent order makes a wrong tag visible at a glance.
-- Tag only links **to this site**. Outbound links to other people's sites get nothing.
+- Tag only links **to this site**, and to the project dashboard
+  (`explore.us-presidential-election-center.org`), which shares this site's Umami website.
+  Outbound links to other people's sites get nothing.
 
 ## Applying it — two homes, one source of truth
 
