@@ -20,12 +20,12 @@ no later work can fill.
 
 ## The parameters
 
-| Parameter      | Required | Value                                                                              | Notes                                                               |
-| -------------- | -------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| `utm_source`   | yes      | the platform: `linkedin`, `devto`, `medium`, `reddit`, `x`, `github`, `newsletter` | Closed vocabulary — see below. Add values deliberately, not ad hoc. |
-| `utm_medium`   | yes      | `social` for posts; `referral` for a link placed in a profile or bio               | Two values. Resist growing this.                                    |
-| `utm_campaign` | yes      | the individual post slug, e.g. `222-votes-away`                                    | Keyed per post, not per series — see below.                         |
-| `utm_content`  | no       | distinguishes two links to this site within the same post                          | Use only when a single post carries more than one link.             |
+| Parameter      | Required | Value                                                                                      | Notes                                                               |
+| -------------- | -------- | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------- |
+| `utm_source`   | yes      | the platform: `linkedin`, `devto`, `medium`, `reddit`, `x`, `github`, `newsletter`, `blog` | Closed vocabulary — see below. Add values deliberately, not ad hoc. |
+| `utm_medium`   | yes      | `social` for posts; `referral` for a link placed in a profile or bio                       | Two values. Resist growing this.                                    |
+| `utm_campaign` | yes      | the individual post slug, e.g. `222-votes-away`                                            | Keyed per post, not per series — see below.                         |
+| `utm_content`  | no       | distinguishes two links to this site within the same post                                  | Use only when a single post carries more than one link.             |
 
 `utm_term` is unused. It exists for paid-search keywords; nothing here is paid search.
 
@@ -46,15 +46,23 @@ campaign. Read LinkedIn's total as tagged visits plus untagged `linkedin.com` re
 
 ### `utm_source` — closed vocabulary
 
-| Value        | Where                                                       |
-| ------------ | ----------------------------------------------------------- |
-| `linkedin`   | LinkedIn posts, comments, and the LinkedIn profile itself   |
-| `devto`      | dev.to articles and TIL posts                               |
-| `medium`     | Medium articles, including imports of a post from this site |
-| `reddit`     | Reddit posts and comments                                   |
-| `x`          | X / Twitter posts and threads                               |
-| `github`     | GitHub profile README, repo READMEs, issue and PR comments  |
-| `newsletter` | any email newsletter placement                              |
+| Value        | Where                                                                           |
+| ------------ | ------------------------------------------------------------------------------- |
+| `linkedin`   | LinkedIn posts, comments, and the LinkedIn profile itself                       |
+| `devto`      | dev.to articles and TIL posts                                                   |
+| `medium`     | Medium articles, including imports of a post from this site                     |
+| `reddit`     | Reddit posts and comments                                                       |
+| `x`          | X / Twitter posts and threads                                                   |
+| `github`     | GitHub profile README, repo READMEs, issue and PR comments                      |
+| `newsletter` | any email newsletter placement                                                  |
+| `blog`       | this site's own posts, linking the project dashboard (with `utm_medium=social`) |
+
+`blog` is for links from this site's posts into the project dashboard,
+`explore.us-presidential-election-center.org`, which shares this site's Umami website. Such a
+link is in a post, so its medium is `social`, as for any post, and its campaign is the slug of
+the post it sits in. What else links into the dashboard need (linking a page's current
+address, a campaign for a placement tied to no post) is in the analysis repo's
+[`docs/utm-links.md`](https://github.com/frederick-douglas-pearce/us-presidential-vote-analysis/blob/main/docs/utm-links.md).
 
 The vocabulary is closed on purpose. Two spellings of the same platform (`dev.to` and
 `devto`, `twitter` and `x`) split one channel into two rows in the dashboard, and nothing
@@ -142,7 +150,9 @@ https://frederick-douglas-pearce.github.io/?utm_source=github&utm_medium=referra
 - All values are **lowercase**. Umami treats `LinkedIn` and `linkedin` as two values.
 - Order the parameters `source`, `medium`, `campaign`, `content`. Order is not
   semantically meaningful, but a consistent order makes a wrong tag visible at a glance.
-- Tag only links **to this site**. Outbound links to other people's sites get nothing.
+- Tag only links **to this site**, and to the project dashboard
+  (`explore.us-presidential-election-center.org`), which shares this site's Umami website.
+  Outbound links to other people's sites get nothing.
 
 ## Applying it — two homes, one source of truth
 
@@ -154,7 +164,9 @@ projects** — so this site's vocabulary must not be baked into it, or one proje
 taxonomy leaks into every other repo the agent serves.
 
 The consequence for anyone driving that agent: **the delegation prompt must point at this
-file by path.** See the "Marketing and social drafts" section of `CLAUDE.md`.
+file by path.** See the "Marketing and social drafts" section of `CLAUDE.md`. A delegation
+that may link the dashboard also names the analysis repo's
+[`docs/utm-links.md`](https://github.com/frederick-douglas-pearce/us-presidential-vote-analysis/blob/main/docs/utm-links.md).
 
 ## Verifying a tag landed
 
