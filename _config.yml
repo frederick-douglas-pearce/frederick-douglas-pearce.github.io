@@ -313,7 +313,7 @@ display_tags: [] # tags to display on the front page of the blog
 # before its first post lands: _pages/blog.md only renders a chip for a category
 # that has posts, so an early entry stays hidden instead of linking to an archive
 # page jekyll-archives never generated.
-display_categories: ["claude-code-sessions", "us-presidential-vote", "claude-code-loop"]
+display_categories: ["claude-code-sessions", "us-presidential-vote", "claude-code-loop", "sportswear-sustainability-review"]
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar
