@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://frederick-douglas-pearce.github.io/esg-news/</id>
   <title>ESG Sportswear News</title>
-  <updated>2026-12-04T15:00:28.212098+00:00</updated>
+  <updated>2026-12-05T15:00:27.976243+00:00</updated>
   <author>
     <name>ESG News Classifier</name>
     <uri>https://frederick-douglas-pearce.github.io</uri>
@@ -28,8 +28,8 @@
     <link href="https://www.textileworld.com/textile-world/2025/09/purpose-driven-and-material-innovation-xpore-teams-up-with-patagonia-and-industry-leaders-at-from-material-science-to-mission-2025-circular-economy-forum/"/>
     <summary>Brands: Patagonia | Categories: Environmental, Social | Source: textileworld.com</summary>
     <category term="Patagonia" label="Patagonia"/>
-    <category term="social" label="Social"/>
     <category term="environmental" label="Environmental"/>
+    <category term="social" label="Social"/>
     <published>2025-09-23T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -159,9 +159,9 @@
     <link href="https://www.motherjones.com/sponsored/patagonias-playbook-for-environmental-activism/"/>
     <summary>Brands: Patagonia | Categories: Environmental, Governance, Social | Source: motherjones.com</summary>
     <category term="Patagonia" label="Patagonia"/>
+    <category term="environmental" label="Environmental"/>
     <category term="social" label="Social"/>
     <category term="governance" label="Governance"/>
-    <category term="environmental" label="Environmental"/>
     <published>2025-11-12T19:45:00+00:00</published>
   </entry>
   <entry>
@@ -251,9 +251,9 @@
     <link href="https://www.yahoo.com/news/articles/patagonia-paradox-successes-contradictions-founder-040001948.html"/>
     <summary>Brands: Patagonia | Categories: Environmental, Governance, Social | Source: yahoo.com</summary>
     <category term="Patagonia" label="Patagonia"/>
+    <category term="environmental" label="Environmental"/>
     <category term="social" label="Social"/>
     <category term="governance" label="Governance"/>
-    <category term="environmental" label="Environmental"/>
     <published>2025-12-02T04:30:00+00:00</published>
   </entry>
   <entry>
@@ -293,9 +293,9 @@
     <link href="https://www.deseret.com/business/2025/12/01/patagonia-biography-yvon-chouinard-david-gelles-succession-outdoor-gear/"/>
     <summary>Brands: Patagonia | Categories: Environmental, Governance, Social | Source: deseret.com</summary>
     <category term="Patagonia" label="Patagonia"/>
+    <category term="environmental" label="Environmental"/>
     <category term="social" label="Social"/>
     <category term="governance" label="Governance"/>
-    <category term="environmental" label="Environmental"/>
     <published>2025-12-02T23:15:00+00:00</published>
   </entry>
   <entry>
@@ -305,8 +305,8 @@
     <link href="https://www.theguardian.com/media/2025/dec/03/nike-superdry-and-lacoste-ads-banned-in-uk-over-misleading-green-claims"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: theguardian.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2025-12-03T01:00:00+00:00</published>
   </entry>
   <entry>
@@ -316,8 +316,8 @@
     <link href="https://www.hamhigh.co.uk/news/national/25668232.nike-superdry-lacoste-ads-banned-exaggerating-sustainability-claims/"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: hamhigh.co.uk</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2025-12-03T01:45:00+00:00</published>
   </entry>
   <entry>
@@ -327,8 +327,8 @@
     <link href="https://www.businessgreen.com/news/4522726/asa-raps-nike-superdry-lacoste-misleading-sustainability-claims"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: businessgreen.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2025-12-03T13:15:00+00:00</published>
   </entry>
   <entry>
@@ -348,8 +348,8 @@
     <link href="https://www.bbc.com/news/articles/ckgm79djr9yo"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: bbc.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2025-12-03T14:30:00+00:00</published>
   </entry>
   <entry>
@@ -389,8 +389,8 @@
     <link href="https://www.yahoo.com/news/articles/sustainable-not-quite-says-asa-205252522.html"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: yahoo.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2025-12-03T21:30:00+00:00</published>
   </entry>
   <entry>
@@ -1073,8 +1073,8 @@
     <link href="https://bravenewcoin.com/insights/nike-sells-rtfkt-nft-studio-as-converse-sales-drop-30-under-new-ceos-athletic-focus"/>
     <summary>Brands: Nike | Categories: Digital Transformation, Governance | Source: bravenewcoin.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="digital_transformation" label="Digital Transformation"/>
+    <category term="governance" label="Governance"/>
     <published>2026-01-07T22:00:00+00:00</published>
   </entry>
   <entry>
@@ -1093,8 +1093,8 @@
     <updated>2026-01-08T17:58:42+00:00</updated>
     <link href="https://www.channelnewsasia.com/business/china-germany-france-puma-trainer-sport-5846736"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: Channel Newsasia</summary>
-    <category term="Anta" label="Anta"/>
     <category term="Puma" label="Puma"/>
+    <category term="Anta" label="Anta"/>
     <category term="governance" label="Governance"/>
     <published>2026-01-08T17:58:42+00:00</published>
   </entry>
@@ -1104,8 +1104,8 @@
     <updated>2026-01-08T23:54:00+00:00</updated>
     <link href="https://www.straitstimes.com/business/companies-markets/chinas-anta-sports-offers-to-buy-pinault-familys-29-puma-stake-sources-say"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: Straitstimes</summary>
-    <category term="Anta" label="Anta"/>
     <category term="Puma" label="Puma"/>
+    <category term="Anta" label="Anta"/>
     <category term="governance" label="Governance"/>
     <published>2026-01-08T23:54:00+00:00</published>
   </entry>
@@ -1135,8 +1135,8 @@
     <updated>2026-01-09T16:11:00+00:00</updated>
     <link href="https://www.manilatimes.net/2026/01/10/business/foreign-business/chinas-anta-sports-has-offered-to-buy-pinault-familys-29-puma-stake/2256235"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: The Manila Times</summary>
-    <category term="Anta" label="Anta"/>
     <category term="Puma" label="Puma"/>
+    <category term="Anta" label="Anta"/>
     <category term="governance" label="Governance"/>
     <published>2026-01-09T16:11:00+00:00</published>
   </entry>
@@ -1458,8 +1458,8 @@
     <updated>2026-01-27T20:15:00+00:00</updated>
     <link href="https://www.webwire.com/ViewPressRel.asp?aId=349704"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: webwire.com</summary>
-    <category term="Anta" label="Anta"/>
     <category term="Puma" label="Puma"/>
+    <category term="Anta" label="Anta"/>
     <category term="governance" label="Governance"/>
     <published>2026-01-27T20:15:00+00:00</published>
   </entry>
@@ -1521,8 +1521,8 @@
     <updated>2026-01-28T18:20:41+00:00</updated>
     <link href="https://www.tekedia.com/antas-29-puma-stake-sparks-market-rally-as-first-abu-dhabi-bank-records-22-profit/"/>
     <summary>Brands: Anta, Puma | Categories: Governance, Social | Source: Tekedia</summary>
-    <category term="Anta" label="Anta"/>
     <category term="Puma" label="Puma"/>
+    <category term="Anta" label="Anta"/>
     <category term="social" label="Social"/>
     <category term="governance" label="Governance"/>
     <published>2026-01-28T18:20:41+00:00</published>
@@ -1614,8 +1614,8 @@
     <updated>2026-02-03T23:00:00+00:00</updated>
     <link href="https://www.malaymail.com/news/money/2026/02/04/pinaults-puma-exit-how-an-anti-embarrassment-clause-sealed-the-anta-deal/207887"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: Malay Mail</summary>
-    <category term="Anta" label="Anta"/>
     <category term="Puma" label="Puma"/>
+    <category term="Anta" label="Anta"/>
     <category term="governance" label="Governance"/>
     <published>2026-02-03T23:00:00+00:00</published>
   </entry>
@@ -1636,8 +1636,8 @@
     <link href="https://menafn.com/1110695818/Berger-Montague-PC-Investigates-Under-Armour-Incs-Board-Of-Directors-For-Breach-Of-Fiduciary-Duty-NYSE-UA"/>
     <summary>Brands: Under Armour | Categories: Digital Transformation, Governance | Source: Menafn</summary>
     <category term="Under Armour" label="Under Armour"/>
-    <category term="governance" label="Governance"/>
     <category term="digital_transformation" label="Digital Transformation"/>
+    <category term="governance" label="Governance"/>
     <published>2026-02-04T11:46:22+00:00</published>
   </entry>
   <entry>
@@ -2044,8 +2044,8 @@
     <link href="https://www.globenewswire.com/fr/news-release/2026/02/10/3235335/0/en/Berger-Montague-PC-Investigates-Under-Armour-Inc-s-Board-of-Directors-for-Breach-of-Fiduciary-Duty-NYSE-UA.html"/>
     <summary>Brands: Under Armour | Categories: Digital Transformation, Governance | Source: Globenewswire_fr</summary>
     <category term="Under Armour" label="Under Armour"/>
-    <category term="governance" label="Governance"/>
     <category term="digital_transformation" label="Digital Transformation"/>
+    <category term="governance" label="Governance"/>
     <published>2026-02-10T13:41:00+00:00</published>
   </entry>
   <entry>
@@ -2221,8 +2221,8 @@
     <link href="https://www.webpronews.com/adidas-data-breach-exposes-millions-of-customer-records-through-third-party-vendor-weakness/"/>
     <summary>Brands: Adidas | Categories: Digital Transformation, Governance | Source: Webpronews</summary>
     <category term="Adidas" label="Adidas"/>
-    <category term="governance" label="Governance"/>
     <category term="digital_transformation" label="Digital Transformation"/>
+    <category term="governance" label="Governance"/>
     <published>2026-02-20T13:05:06+00:00</published>
   </entry>
   <entry>
@@ -2252,8 +2252,8 @@
     <updated>2026-02-26T16:01:00+00:00</updated>
     <link href="https://www.manilatimes.net/2026/02/27/business/foreign-business/puma-to-remain-loss-making-this-year-cancels-dividend-in-turnaround-drive/2286150"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: The Manila Times</summary>
-    <category term="Anta" label="Anta"/>
     <category term="Puma" label="Puma"/>
+    <category term="Anta" label="Anta"/>
     <category term="governance" label="Governance"/>
     <published>2026-02-26T16:01:00+00:00</published>
   </entry>
@@ -2632,8 +2632,8 @@
     <link href="https://www.kagstv.com/article/news/local/texas/texas-ag-ken-paxton-investigating-lululemon-over-potentially-harmful-chemicals-in-its-products/287-7c257954-b83f-46e6-9c1f-d35df8541f16"/>
     <summary>Brands: Lululemon | Categories: Environmental, Governance | Source: kagstv.com</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-04-13T20:00:00+00:00</published>
   </entry>
   <entry>
@@ -2654,8 +2654,8 @@
     <link href="https://wchstv.com/news/nation-world/texas-attorney-general-launches-investigation-into-lululemon-over-chemical-concerns"/>
     <summary>Brands: Lululemon | Categories: Environmental, Governance | Source: wchstv.com</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-04-13T21:15:00+00:00</published>
   </entry>
   <entry>
@@ -2665,9 +2665,9 @@
     <link href="https://www.breitbart.com/politics/2026/04/13/texas-launches-investigation-into-lululemon-over-potential-presence-of-forever-chemicals-in-apparel/"/>
     <summary>Brands: Lululemon | Categories: Environmental, Governance, Social | Source: breitbart.com</summary>
     <category term="Lululemon" label="Lululemon"/>
+    <category term="environmental" label="Environmental"/>
     <category term="social" label="Social"/>
     <category term="governance" label="Governance"/>
-    <category term="environmental" label="Environmental"/>
     <published>2026-04-13T21:30:00+00:00</published>
   </entry>
   <entry>
@@ -2677,8 +2677,8 @@
     <link href="https://us.headtopics.com/news/texas-attorney-general-launches-probe-into-lululemon-s-82179042"/>
     <summary>Brands: Lululemon | Categories: Environmental, Governance</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-04-13T22:06:53+00:00</published>
   </entry>
   <entry>
@@ -2759,8 +2759,8 @@
     <link href="http://africa.chinadaily.com.cn/a/202604/16/WS69e038e3a310d6866eb43b53.html"/>
     <summary>Brands: Lululemon | Categories: Environmental, Governance | Source: africa.chinadaily.com.cn</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-04-16T02:45:00+00:00</published>
   </entry>
   <entry>
@@ -3686,8 +3686,8 @@
     <link href="https://www.cityam.com/adidas-calvin-klein-and-uniqlo-ads-banned-over-greenwashing/"/>
     <summary>Brands: Adidas | Categories: Environmental, Governance | Source: City A.m.</summary>
     <category term="Adidas" label="Adidas"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-06-23T23:01:00+00:00</published>
   </entry>
   <entry>
@@ -3899,8 +3899,8 @@
     <link href="https://economictimes.indiatimes.com/news/new-updates/patagonia-founder-yvon-chouinard-slept-on-dirt-floors-lived-on-1-a-day-ate-dented-cat-food-and-then-gave-away-his-3-billion-company-/articleshow/132638708.cms"/>
     <summary>Brands: Patagonia | Categories: Environmental, Governance | Source: economictimes.indiatimes.com</summary>
     <category term="Patagonia" label="Patagonia"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-07-26T09:30:00+00:00</published>
   </entry>
   <entry>
@@ -4145,8 +4145,8 @@
     <link href="https://www.933thedrive.com/2026/09/08/nike-shareholders-reject-climate-proposal-backed-by-norway-wealth-fund/"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: 933thedrive.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-09-08T20:30:00+00:00</published>
   </entry>
   <entry>
@@ -4156,8 +4156,8 @@
     <link href="https://www.thestar.com.my/business/business-news/2026/09/10/shareholders-reject-nike-proposal-backed-by-norway-wealth-fund"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: The Star</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-09-09T16:00:00+00:00</published>
   </entry>
   <entry>
@@ -4167,8 +4167,8 @@
     <link href="https://newsable.asianetnews.com/world/nike-shareholders-reject-climate-transparency-proposal-as-company-faces-sales-slump-and-regulatory-scrutiny-articleshow-4g4cpnm"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: Asianet Newsable</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-09-13T07:24:58+00:00</published>
   </entry>
   <entry>

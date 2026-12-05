@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:00:23.529813+00:00",
+  "generated_at": "2026-12-05T15:00:23.436360+00:00",
   "total_articles": 468,
   "brands": [
     "361 Degrees",
@@ -32,22 +32,12 @@
   "categories": ["digital_transformation", "environmental", "governance", "social"],
   "scorecard": {
     "period_days": 14,
-    "period_start": "2026-11-20",
-    "period_end": "2026-12-04",
-    "articles_in_period": 9,
-    "articles_after_dedup": 8,
+    "period_start": "2026-11-21",
+    "period_end": "2026-12-05",
+    "articles_in_period": 8,
+    "articles_after_dedup": 7,
     "duplicates_removed": 1,
     "top_brands": [
-      {
-        "brand": "Decathlon",
-        "total": 3,
-        "environmental": 2,
-        "social": 1,
-        "governance": 0,
-        "digital_transformation": 0,
-        "article_count": 2,
-        "medal": "gold"
-      },
       {
         "brand": "Umbro",
         "total": 2,
@@ -55,6 +45,16 @@
         "social": 0,
         "governance": 0,
         "digital_transformation": 2,
+        "article_count": 1,
+        "medal": "gold"
+      },
+      {
+        "brand": "Decathlon",
+        "total": 1,
+        "environmental": 0,
+        "social": 1,
+        "governance": 0,
+        "digital_transformation": 0,
         "article_count": 1,
         "medal": "silver"
       },
@@ -66,7 +66,7 @@
         "governance": 0,
         "digital_transformation": 1,
         "article_count": 1,
-        "medal": "bronze"
+        "medal": "silver"
       }
     ],
     "bottom_brands": [
@@ -76,22 +76,22 @@
     ],
     "all_brand_scores": [
       {
-        "brand": "Decathlon",
-        "total": 3,
-        "environmental": 2,
-        "social": 1,
-        "governance": 0,
-        "digital_transformation": 0,
-        "article_count": 2,
-        "medal": "gold"
-      },
-      {
         "brand": "Umbro",
         "total": 2,
         "environmental": 0,
         "social": 0,
         "governance": 0,
         "digital_transformation": 2,
+        "article_count": 1,
+        "medal": "gold"
+      },
+      {
+        "brand": "Decathlon",
+        "total": 1,
+        "environmental": 0,
+        "social": 1,
+        "governance": 0,
+        "digital_transformation": 0,
         "article_count": 1,
         "medal": "silver"
       },
@@ -103,7 +103,7 @@
         "governance": 0,
         "digital_transformation": 1,
         "article_count": 1,
-        "medal": "bronze"
+        "medal": "silver"
       },
       { "brand": "New Balance", "total": -1, "environmental": 0, "social": 0, "governance": 0, "digital_transformation": -1, "article_count": 1 },
       { "brand": "Nike", "total": -1, "environmental": 0, "social": -1, "governance": 0, "digital_transformation": 0, "article_count": 1 },
