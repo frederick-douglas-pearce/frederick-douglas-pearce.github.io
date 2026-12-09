@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:00:24.912321+00:00",
+  "generated_at": "2026-12-09T15:00:24.480987+00:00",
   "total_articles": 469,
   "brands": [
     "361 Degrees",
@@ -32,10 +32,10 @@
   "categories": ["digital_transformation", "environmental", "governance", "social"],
   "scorecard": {
     "period_days": 14,
-    "period_start": "2026-11-24",
-    "period_end": "2026-12-08",
-    "articles_in_period": 6,
-    "articles_after_dedup": 6,
+    "period_start": "2026-11-25",
+    "period_end": "2026-12-09",
+    "articles_in_period": 5,
+    "articles_after_dedup": 5,
     "duplicates_removed": 0,
     "top_brands": [
       {
@@ -47,16 +47,6 @@
         "digital_transformation": 0,
         "article_count": 2,
         "medal": "gold"
-      },
-      {
-        "brand": "Under Armour",
-        "total": 1,
-        "environmental": 0,
-        "social": 0,
-        "governance": 0,
-        "digital_transformation": 1,
-        "article_count": 1,
-        "medal": "silver"
       }
     ],
     "bottom_brands": [
@@ -74,16 +64,6 @@
         "digital_transformation": 0,
         "article_count": 2,
         "medal": "gold"
-      },
-      {
-        "brand": "Under Armour",
-        "total": 1,
-        "environmental": 0,
-        "social": 0,
-        "governance": 0,
-        "digital_transformation": 1,
-        "article_count": 1,
-        "medal": "silver"
       },
       { "brand": "New Balance", "total": -1, "environmental": 0, "social": 0, "governance": 0, "digital_transformation": -1, "article_count": 1 },
       { "brand": "Nike", "total": -1, "environmental": 0, "social": -1, "governance": 0, "digital_transformation": 0, "article_count": 1 },
