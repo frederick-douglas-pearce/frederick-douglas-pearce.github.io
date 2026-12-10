@@ -59,8 +59,8 @@ npx prettier . --write
 The pin (`prettier` + `@shopify/prettier-plugin-liquid` in `package.json`) is exact on
 purpose: the upstream repos that publish posts here run the _same_ pinned gate, and a
 caret range lets them drift and pass upstream while failing here. If you bump the pin,
-bump it in `claude-code-sessions` and `us-presidential-vote-analysis` too, and in
-`claude-code-loop` once its publishing pipeline (claude-code-loop#177) exists.
+bump it in `claude-code-sessions`, `us-presidential-vote-analysis` and
+`sportswear-esg-news-classifier` too, and in `claude-code-loop` once its publishing pipeline (claude-code-loop#177) exists.
 
 `.prettierignore` excludes vendored/minified assets and the three generated data files,
 `_data/esg_news.json`, `_data/repository_stats.json` and `_data/activity.json` — see
@@ -69,8 +69,8 @@ below.
 ## Content comes from three places, and two of them are not this repo
 
 1. **`_posts/` is written by external syncs**, not authored here. Commits are titled
-   `chore(sync): publish posts from <repo>@<sha>`, from `claude-code-sessions` and
-   `us-presidential-vote-analysis`, with `claude-code-loop` to follow (claude-code-loop#177).
+   `chore(sync): publish posts from <repo>@<sha>`, from `claude-code-sessions`,
+   `us-presidential-vote-analysis` and `sportswear-esg-news-classifier`, with `claude-code-loop` to follow (claude-code-loop#177).
    Post bodies are copied byte-for-byte, so **editing a post here is reverted on the next
    sync** — fix it upstream. All publishers write into the same `_posts/` namespace and
    cannot see each other; slug collisions are prevented only by operator convention.
@@ -108,7 +108,7 @@ below.
 ## Blog taxonomy: `categories` means _series_
 
 One category per publishing repo (`claude-code-sessions`, `us-presidential-vote`,
-`claude-code-loop`); kind of post and subject live on **tags**. The chips on `/blog/` are
+`claude-code-loop`, `sportswear-sustainability-review`); kind of post and subject live on **tags**. The chips on `/blog/` are
 `display_categories` in `_config.yml`, so that list _is_ the series filter —
 `jekyll-archives` generates `/blog/category/<name>/` with no custom code.
 
