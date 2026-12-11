@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
   <title id="t">Test site: S-wave velocity profile and source-receiver layout</title>
-  <desc id="d">Redrawn from Figure D.1 of Pearce (2015), Appendix D. Panel a: S-wave velocity against depth, about 120 m/s at the surface, stepping up at 2, 4.5 and 7 m to about 215 m/s, then to about 670 m/s below 11 m. Panel b: cross-section at the same depth scale with the vibrator on its 2 by 2 m base plate, receivers R1 to R4 at 1.5 m spacing, and impedance contrasts at 2, 4.5, 7 (water table) and 11 m. An inset map shows the plate, its two accelerometers and the receiver line.</desc>
+  <desc id="d">Redrawn from the site figure of the original study. Panel a: S-wave velocity against depth, about 120 m/s at the surface, stepping up at 2, 4.5 and 7 m to about 215 m/s, then to about 670 m/s below 11 m. Panel b: cross-section at the same depth scale with the vibrator on its 2 by 2 m base plate, receivers R1 to R4 at 1.5 m spacing, and impedance contrasts at 2, 4.5, 7 (water table) and 11 m. An inset map shows the plate, its two accelerometers and the receiver line.</desc>
   <rect width="700" height="450" fill="#ffffff"/>
   <!-- Depth scale shared by both panels: y = 120 + 20 * depth_m (0-14 m). -->
 
