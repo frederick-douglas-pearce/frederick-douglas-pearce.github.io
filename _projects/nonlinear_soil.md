@@ -37,7 +37,7 @@ Site response models, the tools engineers use to predict shaking at a soil site,
 
 <div class="row mt-3">
     <div class="col-md-10 mx-auto">
-        {% include figure.liquid loading="eager" path="assets/img/nonlinear_soil_setup.svg" class="img-fluid rounded z-depth-1" alt="Two panels. Left: S-wave velocity against depth, about 120 m/s at the surface, rising in steps to about 215 m/s by 7 m and jumping to about 670 m/s below 11 m. Right: a cross-section at the same depth scale with the vibrator plate at the surface, four receivers R1 to R4 in a line beside it, and horizontal lines marking layer boundaries at 2, 4.5, 7 (the water table) and 11 m; an inset map shows the plate, two source accelerometers on it and the receiver line." caption="The test site, redrawn from the original figure. (a) S-wave velocity with depth, modified from Kurtulus et al. (2005). (b) Source and receivers at the same scale: the vibrator's 2 × 2 m base plate (black square, with its two accelerometers in red) and receivers R1–R4 at 1.5 m spacing. Horizontal lines mark impedance contrasts at 2 m, 4.5 m, 7 m (the water table, dashed) and 11 m." %}
+        {% include figure.liquid loading="eager" path="assets/img/nonlinear_soil_setup.svg" class="img-fluid rounded z-depth-1" alt="Two panels. Left: S-wave velocity against depth, about 100 m/s at the surface, rising in steps to about 230 m/s and jumping to about 670 m/s in the shale below about 12 m. Right: a cross-section at the same depth scale with the vibrator plate at the surface, four receivers R1 to R4 in a line beside it, and horizontal lines marking the layer boundaries, including the water table; an inset map shows the plate, two source accelerometers on it and the receiver line." caption="The test site, redrawn from the original figure. (a) S-wave velocity with depth, from Kurtulus et al. (2005). (b) Source and receivers at the same scale: the vibrator's 2 × 2 m base plate (black square, with its two accelerometers in red) and receivers R1–R4 at 1.5 m spacing, the first 0.35 m from the plate. Horizontal lines mark the main layer boundaries, at about 2 m, 4.5 m, 7 m (the water table, dashed) and 11 m." %}
     </div>
 </div>
 
@@ -45,7 +45,7 @@ Site response models, the tools engineers use to predict shaking at a soil site,
 
 **Source.** The vibrator truck was T-Rex, one of the large mobile shakers of the National Science Foundation's Network for Earthquake Engineering Simulation (NEES). It delivers up to about 267 kN (27 metric tons-force) of vertical force through a 2 × 2 m base plate. A function generator controlled its frequency and drive level, and two accelerometers on the plate recorded the force it actually delivered to the ground.
 
-**Receivers.** Four three-component strong-motion accelerometers (Kinemetrics K2, rated beyond 2 g), R1–R4, stood in a north–south line from the source at 1.5 m spacing, as close to the plate as possible to catch the largest motions. Each was anchored to a small concrete pad, about 0.35 m across and matched to the soil's density, so the pads followed the ground without changing it.
+**Receivers.** Four three-component strong-motion accelerometers (Kinemetrics K2, rated beyond 2 g), R1–R4, stood in a north–south line from the source at 1.5 m spacing, the first 0.35 m from the edge of the plate, as close to the plate as possible to catch the largest motions. Each was anchored to a small concrete pad, about 0.35 m across and matched to the soil's density, so the pads followed the ground without changing it.
 
 **Source protocol.** The shaking sequence borrows a laboratory technique, Nonlinear Resonance Ultrasound Spectroscopy (NRUS), which detects nonlinearity in a sample by tracking how its resonances move as the drive level rises:
 
@@ -84,28 +84,47 @@ Reading the amplitude off the driving frequency's curve once it settles gives on
 
 ## Results
 
-The truck's own output varies with frequency and drive level, so the receiver spectra on their own can't show what the soil is doing. Two kinds of amplitude ratio remove the source's imprint. The same kind of ratio is used to detect nonlinearity in earthquake recordings.
+The truck's own output varies with frequency and drive level, so the receiver spectra on their own can't show what the soil is doing. Two kinds of spectral ratio remove the source's imprint. The same kind of ratio is used to detect nonlinearity in earthquake recordings.
 
-**Receiver / source ratios.** Dividing each receiver's spectrum by the source output spectrum leaves the response of the soil between the plate and that receiver, the field equivalent of the resonance curve of a lab sample. As the drive level rises, the peaks shift steadily to lower frequencies: the largest, between 40 and 50 Hz at the lowest drive level, move down by as much as 35%.
+Both figures below use the same layout. Each panel's horizontal axis steps through the 11 drive levels, weakest (A1) to strongest (A11), and its vertical axis is the driving frequency. Color is the spectral ratio, so a resonance of the soil shows up as a bright band. A band that slopes downward to the right is a resonance moving to lower frequency as the shaking gets stronger: the soil is softening.
+
+**Receiver / source ratios.** Dividing each receiver's spectrum by the source output spectrum leaves the response of the soil between the plate and that receiver, the field equivalent of the resonance curve of a lab sample. As the drive level rises, the bright bands slope smoothly to lower frequencies at every receiver and on both components.
 
 <div class="row mt-3">
-    <div class="col-12">
-        {% include figure.liquid loading="eager" path="assets/img/nonlinear_soil_peak_shift.png" class="img-fluid rounded z-depth-1" alt="Four line plots, one per receiver, of amplitude ratio against frequency from 10 to 50 Hz, each with a black, a blue and a red curve. In every panel the black curve peaks between about 40 and 45 Hz and the red curve peaks lower, between about 27 and 35 Hz, with the separation largest at the farthest receivers." caption="Receiver / source amplitude ratios, vertical component, for receivers R1 to R4 (left to right) at the lowest (black), middle (blue) and highest (red) drive levels. As the shaking gets stronger the soil softens and the peak response moves to lower frequencies, the same shift recorded at soil sites during large earthquakes." %}
+    <div class="col-md-10 mx-auto">
+        {% include figure.liquid loading="eager" path="assets/img/nonlinear_soil_receiver_source.png" class="img-fluid rounded z-depth-1" alt="Eight color panels in two rows, vertical components on top and north-south components below, one column per receiver R1 to R4. Each panel plots frequency from 10 to 50 Hz against source amplitude from A1 to A11, colored by spectral ratio from about 0.05 (blue) to 0.2 (red). Bright bands between 30 and 45 Hz slope downward from left to right in every panel, and the response is weak (blue) below about 20 Hz." caption="Receiver / source spectral ratios for the vertical (top) and north–south (bottom) components at receivers R1 to R4, on one shared color scale. Source amplitude increases from left to right. In every panel the bright resonance bands drift to lower frequency as the shaking gets stronger. Below about 20 Hz the truck couples poorly to the ground and the ratios fall off. From Johnson et al. (2009), Figure 7." %}
     </div>
 </div>
 
-**Receiver / receiver ratios.** A receiver / source ratio includes the contact between the plate and the ground, where the strains are largest and some of the nonlinearity could be local. Dividing the spectrum of each receiver by that of its neighbor closer to the source cancels everything that happens before the wave reaches the nearer receiver. These ratios show the same downward peak shift as the drive level rises. The nonlinear response is therefore not confined to the area around the plate: it persists in the soil formation across the array.
+**Receiver / receiver ratios.** A receiver / source ratio includes the contact between the plate and the ground, where the strains are largest and some of the nonlinearity could be local. Dividing the spectrum of each receiver by that of its neighbor closer to the source cancels everything that happens before the wave reaches the nearer receiver, leaving the response of the soil between the two. These ratios show the same downward shift, with sharper peaks. The nonlinear response is therefore not confined to the area around the plate: it persists in the soil formation across the array.
 
-**Depth dependence.** The receiver / receiver ratios change most at high frequencies and much less below 20 Hz. Surface waves at higher frequencies sample shallower soil, so the strongest softening is near the surface, where confining pressure is lowest. Laboratory tests predict this, and the Garner Valley experiment found it independently by inverting surface-wave velocities, which placed the largest changes in the upper 4 m.
+<div class="row mt-3">
+    <div class="col-md-10 mx-auto">
+        {% include figure.liquid loading="eager" path="assets/img/nonlinear_soil_receiver_receiver.png" class="img-fluid rounded z-depth-1" alt="Six color panels in two rows, vertical components on top and north-south components below, one column per adjacent receiver pair R2/R1, R3/R2 and R4/R3. Each panel plots frequency from 10 to 50 Hz against source amplitude from A1 to A11, each with its own color scale. Narrow bright bands run nearly flat across the weaker drive levels, then bend sharply downward past about A6; in the north-south R2/R1 panel a band near 37 Hz drops to about 28 Hz." caption="Receiver / receiver spectral ratios for adjacent pairs R2/R1, R3/R2 and R4/R3, vertical (top) and north–south (bottom) components; each panel has its own color scale. The resonance bands hold steady at low drive levels, then drop quickly once the shaking is strong enough, the same shape as a laboratory modulus reduction curve. From Johnson et al. (2009), Figure 8." %}
+    </div>
+</div>
+
+**How much the soil softened.** The receiver / receiver peaks don't shift steadily. They hold nearly flat at the weaker drive levels and then drop quickly at the stronger ones, the shape of the modulus reduction curves geotechnical engineers measure in the lab, where a soil's stiffness holds until the strain passes a threshold and then falls. The largest north–south peak in the R2/R1 ratio drops from about 37.5 Hz to 28 Hz, 75% of its unshaken frequency. If that peak is a shear wave resonating in a soil layer, its frequency scales with the layer's shear-wave velocity, which scales with the square root of the shear modulus, $$\mu$$:
+
+$$
+\frac{\mu_{\text{shaken}}}{\mu_{0}} = \left(\frac{f_{\text{shaken}}}{f_{0}}\right)^{2} \approx \left(\frac{28}{37.5}\right)^{2} \approx 0.56
+$$
+
+So the strongest shaking cut the soil's shear stiffness to about 56% of its unshaken value. On the vertical component, the most prominent R2/R1 peak, at 26 Hz, shifts by about 5 Hz, a reduction to about 65%. Horizontal motion softened the soil more than vertical motion, as earthquake recordings also suggest.
+
+**Consistent with the lab and with a second site.** Resonant column tests on soil samples from this site show modulus reductions in the same range at shear strains of about 2–4 × 10<sup>-4</sup>. The Garner Valley experiment found reductions of 55–65% from surface-wave velocities at estimated strains of about 1.5–4 × 10<sup>-4</sup>. This experiment got there in situ, from a single pair of receivers, with no sample taken out of the ground.
+
+**Depth dependence.** The receiver / receiver ratios change most at high frequencies and much less below 20 Hz. Waves at higher frequencies sample shallower soil, so the strongest softening appears to be near the surface, where confining pressure is lowest. Laboratory tests predict this, and the Garner Valley experiment placed its largest changes in the upper 4 m. Pinning down the relationship between frequency and depth will take full nonlinear modeling of the wavefield.
 
 <div class="mt-5"></div>
 
 ## Implications for Earthquake Ground Motion
 
-- **The field signature matches earthquakes.** The downward shift of peak frequency with shaking strength is the same nonlinear behavior seen in strong-motion recordings at soil sites, measured here under controlled, repeatable conditions with a known source.
-- **In situ data for testing models.** The measurements come from an open, layered, natural formation at seismic wavelengths, with depth-dependent properties no lab sample has. They are the observations needed to test site response models that now depend on lab-derived curves and one-dimensional shear-wave assumptions.
+- **The field signature matches earthquakes.** The downward shift of resonance frequency with shaking strength is the nonlinear behavior seen in strong-motion recordings at soil sites, such as the 1994 Northridge earthquake, measured here under controlled, repeatable conditions with a known source.
+- **A field-scale resonant column test.** Treating the soil next to the truck like a lab sample under resonance gives modulus reductions that agree with lab tests on the same soil, without needing a full model of the near-source wavefield.
 - **Nonlinearity beyond the source.** The receiver / receiver ratios separate pervasive soil nonlinearity from effects at the source contact, a separation an active-source experiment needs before its results can be applied to earthquakes.
-- **Toward inverse methods.** Repeating the method at a site with known nonlinear earthquake response, with a lower-frequency source closer to the frequencies where soil sites resonate during earthquakes, could lead to methods for extracting nonlinear soil parameters directly from field measurements.
+- **In situ data for testing models.** The measurements come from an open, layered, natural formation at seismic wavelengths, with depth-dependent properties no lab sample has. Site response models now depend on lab-derived curves, simple hysteretic soil models and one-dimensional shear waves, and leave out harmonic generation and nonlinear surface waves. Observations like these are what's needed to test them.
+- **Predicting where earthquakes haven't been recorded.** Repeated at sites with known nonlinear earthquake response, and with a source that can shake harder at lower frequencies, the method could lead to inverse methods for extracting nonlinear soil parameters from field measurements, and to predictions of nonlinear response in regions with no strong-motion recordings.
 
 <div class="mt-5"></div>
 
