@@ -106,7 +106,7 @@ Both figures below use the same layout. Each panel's horizontal axis steps throu
 
 **How much the soil softened.** The receiver / receiver peaks don't shift steadily. They hold nearly flat at the weaker drive levels, then drop quickly at the stronger ones. Geotechnical engineers see the same shape in the lab when they plot a soil's stiffness against how hard it is strained: the stiffness holds until the strain passes a threshold, then falls away.
 
-The clearest example is the strongest north–south peak in the R2/R1 ratio, which drops from about 37.5 Hz to 28 Hz between the weakest and strongest shaking. A soil layer rings at a frequency set by how fast shear waves cross it, and that speed depends on the soil's stiffness (its shear modulus, $$\mu$$). Stiffness goes as the square of the frequency, so a 25% drop in frequency means a larger drop in stiffness:
+The clearest example is the strongest north–south peak in the R2/R1 ratio, which drops from about 37.5 Hz to 28 Hz between the weakest and strongest shaking. To turn that into a change in stiffness, the paper makes a simplifying assumption: the peak is a soil layer ringing like a bell as shear waves bounce back and forth in it. The ringing frequency then depends on the soil's stiffness (its shear modulus, $$\mu$$), and stiffness goes as the square of the frequency, so a 25% drop in frequency means a larger drop in stiffness:
 
 $$
 \frac{\mu_{\text{strongest shaking}}}{\mu_{\text{weakest shaking}}} = \left(\frac{28\ \text{Hz}}{37.5\ \text{Hz}}\right)^{2} \approx 0.56
@@ -114,11 +114,11 @@ $$
 
 Under the strongest shaking, the soil kept only about 56% of its original stiffness: it lost about 44%. On the vertical component, the most prominent R2/R1 peak moves from about 26 Hz to 21 Hz, which works out to a stiffness loss of about 35%.
 
-The two losses aren't a like-for-like comparison. The vertical peak sits at a lower frequency, and lower frequencies have longer wavelengths that reach deeper, where the soil is under more pressure and softens less. Earthquake recordings also suggest horizontal shaking softens soil more than vertical shaking does. Either effect, or both, could explain why the vertical component lost less stiffness.
+Horizontal shaking softened the soil more than vertical shaking did, which earthquake recordings also suggest. Treat these numbers as estimates, not precise measurements. Right next to the truck, the ground motion is a complicated mix of many kinds of waves, and the bell-like picture above simplifies it. Even so, it gives stiffness losses that agree with other measurements.
 
 **Consistent with the lab and with a second site.** Lab tests on soil samples taken from this site show stiffness losses of the same size, about 35–45%, at similar strains (about 2–4 × 10<sup>-4</sup>, or 0.02–0.04%). The Garner Valley experiment, using surface-wave speeds instead of resonances, found the same range of losses at similar estimated strains. This experiment measured it in place, from a single pair of receivers, without taking any soil out of the ground.
 
-**Depth dependence.** The receiver / receiver ratios change most at high frequencies and much less below 20 Hz. Waves at higher frequencies sample shallower soil, so the strongest softening appears to be near the surface, where confining pressure is lowest. Laboratory tests predict this, and the Garner Valley experiment placed its largest changes in the upper 4 m. Pinning down the relationship between frequency and depth will take full nonlinear modeling of the wavefield.
+**What's still open.** Lab tests show that soil softens less at depth, where the weight of the soil above holds the grains together more tightly. The Garner Valley experiment found its largest changes in the upper 4 m. Working out which depths these measurements sample, and so where in the soil column the softening happened, will take detailed computer modeling of the wavefield near the truck.
 
 <div class="mt-5"></div>
 
