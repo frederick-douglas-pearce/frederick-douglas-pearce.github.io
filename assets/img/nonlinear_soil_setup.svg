@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Test site: S-wave velocity profile and source-receiver layout</title>
+  <desc id="d">Redrawn from the site figure of the original study. Panel a: S-wave velocity against depth from Kurtulus et al. (2005), about 100 m/s at the surface, rising in steps to about 230 m/s by 6.6 m, then jumping to about 670 m/s in the shale below 11.7 m. Panel b: cross-section at the same depth scale with the vibrator on its 2 by 2 m base plate, receivers R1 to R4 at 1.5 m spacing starting 0.35 m from the plate, and the velocity-model layer boundaries, including the water table at 6.6 m. An inset map shows the plate, its two accelerometers and the receiver line.</desc>
+  <rect width="700" height="450" fill="#ffffff"/>
+  <!-- Depth scale shared by both panels: y = 120 + 20 * depth_m (0-14 m). -->
+
+  <!-- Panel a: Vs profile. x = 80 + 0.16 * Vs (0-1250 m/s). -->
+  <text x="20" y="40" font-size="18">a)</text>
+  <text x="180" y="72" font-size="16" text-anchor="middle">V<tspan font-size="11" dy="4">S</tspan><tspan dy="-4"> (m/s)</tspan></text>
+  <g font-size="14" text-anchor="middle" fill="#000">
+    <text x="160" y="104">500</text>
+    <text x="240" y="104">1000</text>
+  </g>
+  <g stroke="#000" stroke-width="1.5">
+    <line x1="120" y1="120" x2="120" y2="127"/>
+    <line x1="160" y1="120" x2="160" y2="128"/>
+    <line x1="200" y1="120" x2="200" y2="127"/>
+    <line x1="240" y1="120" x2="240" y2="128"/>
+    <line x1="80" y1="200" x2="87" y2="200"/>
+    <line x1="80" y1="280" x2="87" y2="280"/>
+    <line x1="80" y1="360" x2="87" y2="360"/>
+  </g>
+  <rect x="80" y="120" width="200" height="280" fill="none" stroke="#000" stroke-width="2"/>
+  <polyline fill="none" stroke="#000" stroke-width="3.5" stroke-linejoin="miter"
+    points="95.6,120 95.6,126.1 100.5,126.1 100.5,135.2 106.3,135.2 106.3,162.6 112.2,162.6 112.2,205.4 114.1,205.4 114.1,251 116.6,251 116.6,354 187.3,354 187.3,400"/>
+  <g font-size="15" text-anchor="end">
+    <text x="74" y="205">4</text>
+    <text x="74" y="285">8</text>
+    <text x="74" y="365">12</text>
+  </g>
+  <text transform="translate(40 260) rotate(-90)" font-size="17" text-anchor="middle">Depth (m)</text>
+
+  <!-- Panel b: layout. x = 360 + 20 * distance_m; plate spans 2 m. -->
+  <text x="320" y="40" font-size="18">b)</text>
+
+  <!-- Map inset, same scale. -->
+  <rect x="362" y="14" width="296" height="72" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="372" y="33" font-size="14" font-weight="600">Map</text>
+  <line x1="378" y1="40" x2="378" y2="80" stroke="#000" stroke-width="1.5"/>
+  <text x="384" y="65" font-size="14">2 m</text>
+  <rect x="420" y="30" width="40" height="40" fill="none" stroke="#000" stroke-width="2"/>
+  <circle cx="430" cy="40" r="4" fill="#d62728" stroke="#000" stroke-width="1"/>
+  <circle cx="436" cy="46" r="4" fill="#d62728" stroke="#000" stroke-width="1"/>
+  <g fill="#000">
+    <circle cx="467" cy="72" r="3.5"/>
+    <circle cx="497" cy="50" r="3.5"/>
+    <circle cx="527" cy="50" r="3.5"/>
+    <circle cx="557" cy="50" r="3.5"/>
+  </g>
+  <text x="566" y="33" font-size="14" font-weight="600">N</text>
+  <line x1="650" y1="28" x2="590" y2="28" stroke="#000" stroke-width="1.5"/>
+  <path d="M584,28 L594,23 L594,33 Z" fill="#000"/>
+
+  <!-- Cross-section. -->
+  <rect x="428" y="96" width="24" height="18" fill="#000"/>
+  <rect x="420" y="113" width="40" height="7" fill="#000"/>
+  <g fill="#000">
+    <rect x="463.5" y="120" width="7" height="4"/>
+    <rect x="493.5" y="120" width="7" height="4"/>
+    <rect x="523.5" y="120" width="7" height="4"/>
+    <rect x="553.5" y="120" width="7" height="4"/>
+  </g>
+  <g font-size="14" text-anchor="middle">
+    <text x="467" y="110">R1</text>
+    <text x="497" y="110">R2</text>
+    <text x="527" y="110">R3</text>
+    <text x="557" y="110">R4</text>
+  </g>
+  <g stroke="#000" stroke-width="1.5">
+    <line x1="360" y1="162.6" x2="660" y2="162.6"/>
+    <line x1="360" y1="205.4" x2="660" y2="205.4"/>
+    <line x1="360" y1="354" x2="660" y2="354"/>
+  </g>
+  <line x1="360" y1="251" x2="660" y2="251" stroke="#1f77b4" stroke-width="2" stroke-dasharray="7 4"/>
+  <g font-size="13" fill="#444" text-anchor="end">
+    <text x="654" y="246" fill="#1f77b4">water table</text>
+    <text x="654" y="349">silts above · soft shale below</text>
+  </g>
+  <rect x="360" y="120" width="300" height="280" fill="none" stroke="#000" stroke-width="2"/>
+  <g stroke="#000" stroke-width="1.5">
+    <line x1="360" y1="200" x2="367" y2="200"/>
+    <line x1="360" y1="280" x2="367" y2="280"/>
+    <line x1="360" y1="360" x2="367" y2="360"/>
+  </g>
+  <g font-size="15" text-anchor="end">
+    <text x="354" y="205">4</text>
+    <text x="354" y="285">8</text>
+    <text x="354" y="365">12</text>
+  </g>
+  <text transform="translate(322 260) rotate(-90)" font-size="17" text-anchor="middle">Depth (m)</text>
+</svg>
