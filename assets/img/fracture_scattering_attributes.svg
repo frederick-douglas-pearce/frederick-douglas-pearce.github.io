@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 470" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Total recorded amplitude and reflection velocity against fracture density</title>
+  <desc id="d">Redrawn from Figure 5 of the thesis, values read off the original plot. Left: total recorded amplitude, summed over all receivers, relative to the model with no fractures, for fracture densities of 0, 1, 2, 2.86, 4 and 10 fractures per 100 m (spacings of 100, 50, 35, 25 and 10 m). Across the fractures it rises to 2.57, 2.66 and 2.72 times the unfractured level at 1, 2 and 2.86 per 100 m, then falls to 2.02 at 4 and 1.03 at 10. Along the fractures it follows the same shape at lower values: 2.12, 2.17, 2.20, 1.75 and 0.92. Right: the apparent velocity of the reflection from the base of the reservoir. Across the fractures it falls from 3200 m/s with no fractures to 3043, rises to 3077, then falls to 2968, 2872 and 2818 m/s. Along the fractures it stays between 3150 and 3200 m/s.</desc>
+  <rect width="1010" height="470" fill="#ffffff"/>
+  <!-- Panel: Total recorded amplitude. x = 70 + 370*d/10; y = 110+270 - 270*(v-0.8)/(3.0-0.8). -->
+  <text x="70" y="40" font-size="18" font-weight="600" fill="#1a1a1a">Total recorded amplitude</text>
+  <text x="70" y="62" font-size="14" fill="#555">All receivers, relative to the model with no fractures</text>
+  <rect x="107.0" y="110" width="68.8" height="270" fill="#eef1f5"/>
+  <text x="141.4" y="128" font-size="12" fill="#555" text-anchor="middle">strong</text>
+  <text x="141.4" y="142" font-size="12" fill="#555" text-anchor="middle">scattering</text>
+  <line x1="70" y1="355.5" x2="440" y2="355.5" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="62" y="360.0" font-size="13" fill="#555" text-anchor="end">1.0×</text>
+  <line x1="70" y1="294.1" x2="440" y2="294.1" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="62" y="298.6" font-size="13" fill="#555" text-anchor="end">1.5×</text>
+  <line x1="70" y1="232.7" x2="440" y2="232.7" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="62" y="237.2" font-size="13" fill="#555" text-anchor="end">2.0×</text>
+  <line x1="70" y1="171.4" x2="440" y2="171.4" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="62" y="175.9" font-size="13" fill="#555" text-anchor="end">2.5×</text>
+  <line x1="70" y1="110.0" x2="440" y2="110.0" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="62" y="114.5" font-size="13" fill="#555" text-anchor="end">3.0×</text>
+  <line x1="70" y1="380" x2="440" y2="380" stroke="#555" stroke-width="1"/>
+  <line x1="70.0" y1="380" x2="70.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="70.0" y="401" font-size="13" fill="#555" text-anchor="middle">0</text>
+  <line x1="144.0" y1="380" x2="144.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="144.0" y="401" font-size="13" fill="#555" text-anchor="middle">2</text>
+  <line x1="218.0" y1="380" x2="218.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="218.0" y="401" font-size="13" fill="#555" text-anchor="middle">4</text>
+  <line x1="292.0" y1="380" x2="292.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="292.0" y="401" font-size="13" fill="#555" text-anchor="middle">6</text>
+  <line x1="366.0" y1="380" x2="366.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="366.0" y="401" font-size="13" fill="#555" text-anchor="middle">8</text>
+  <line x1="440.0" y1="380" x2="440.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="440.0" y="401" font-size="13" fill="#555" text-anchor="middle">10</text>
+  <text x="255.0" y="424" font-size="14" fill="#1a1a1a" text-anchor="middle">Fractures per 100 m</text>
+  <polyline points="70.0,355.5 107.0,218.0 144.0,211.9 175.8,208.2 218.0,263.4 440.0,365.3" fill="none" stroke="#b8500f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+  <circle cx="70.0" cy="355.5" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <circle cx="107.0" cy="218.0" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <circle cx="144.0" cy="211.9" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <circle cx="175.8" cy="208.2" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <circle cx="218.0" cy="263.4" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <circle cx="440.0" cy="365.3" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <polyline points="70.0,355.5 107.0,162.8 144.0,151.7 175.8,144.4 218.0,230.3 440.0,351.8" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="70.0" cy="355.5" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <circle cx="107.0" cy="162.8" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <circle cx="144.0" cy="151.7" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <circle cx="175.8" cy="144.4" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <circle cx="218.0" cy="230.3" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <circle cx="440.0" cy="351.8" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <text x="450" y="340.7" font-size="13" fill="#1a1a1a">Across</text>
+  <text x="450" y="355.7" font-size="13" fill="#1a1a1a">fractures</text>
+  <text x="450" y="375.1" font-size="13" fill="#1a1a1a">Along</text>
+  <text x="450" y="390.1" font-size="13" fill="#1a1a1a">fractures</text>
+  <!-- Panel: Apparent velocity. x = 565 + 370*d/10; y = 110+270 - 270*(v-2800)/(3250-2800). -->
+  <text x="565" y="40" font-size="18" font-weight="600" fill="#1a1a1a">Apparent velocity</text>
+  <text x="565" y="62" font-size="14" fill="#555">Base-of-reservoir reflection (m/s)</text>
+  <rect x="602.0" y="110" width="68.8" height="270" fill="#eef1f5"/>
+  <line x1="565" y1="380.0" x2="935" y2="380.0" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="557" y="384.5" font-size="13" fill="#555" text-anchor="end">2,800</text>
+  <line x1="565" y1="320.0" x2="935" y2="320.0" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="557" y="324.5" font-size="13" fill="#555" text-anchor="end">2,900</text>
+  <line x1="565" y1="260.0" x2="935" y2="260.0" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="557" y="264.5" font-size="13" fill="#555" text-anchor="end">3,000</text>
+  <line x1="565" y1="200.0" x2="935" y2="200.0" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="557" y="204.5" font-size="13" fill="#555" text-anchor="end">3,100</text>
+  <line x1="565" y1="140.0" x2="935" y2="140.0" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="557" y="144.5" font-size="13" fill="#555" text-anchor="end">3,200</text>
+  <line x1="565" y1="380" x2="935" y2="380" stroke="#555" stroke-width="1"/>
+  <line x1="565.0" y1="380" x2="565.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="565.0" y="401" font-size="13" fill="#555" text-anchor="middle">0</text>
+  <line x1="639.0" y1="380" x2="639.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="639.0" y="401" font-size="13" fill="#555" text-anchor="middle">2</text>
+  <line x1="713.0" y1="380" x2="713.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="713.0" y="401" font-size="13" fill="#555" text-anchor="middle">4</text>
+  <line x1="787.0" y1="380" x2="787.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="787.0" y="401" font-size="13" fill="#555" text-anchor="middle">6</text>
+  <line x1="861.0" y1="380" x2="861.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="861.0" y="401" font-size="13" fill="#555" text-anchor="middle">8</text>
+  <line x1="935.0" y1="380" x2="935.0" y2="385" stroke="#555" stroke-width="1"/>
+  <text x="935.0" y="401" font-size="13" fill="#555" text-anchor="middle">10</text>
+  <text x="750.0" y="424" font-size="14" fill="#1a1a1a" text-anchor="middle">Fractures per 100 m</text>
+  <polyline points="565.0,140.0 602.0,170.0 639.0,155.0 670.8,140.0 713.0,147.8 935.0,152.0" fill="none" stroke="#b8500f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+  <circle cx="565.0" cy="140.0" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <circle cx="602.0" cy="170.0" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <circle cx="639.0" cy="155.0" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <circle cx="670.8" cy="140.0" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <circle cx="713.0" cy="147.8" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <circle cx="935.0" cy="152.0" r="4.5" fill="#b8500f" stroke="#fff" stroke-width="2"/>
+  <polyline points="565.0,140.0 602.0,234.2 639.0,213.8 670.8,279.2 713.0,336.8 935.0,369.2" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="565.0" cy="140.0" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <circle cx="602.0" cy="234.2" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <circle cx="639.0" cy="213.8" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <circle cx="670.8" cy="279.2" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <circle cx="713.0" cy="336.8" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <circle cx="935.0" cy="369.2" r="4.5" fill="#1f5fa8" stroke="#fff" stroke-width="2"/>
+  <text x="945" y="364.4" font-size="13" fill="#1a1a1a">Across</text>
+  <text x="945" y="379.4" font-size="13" fill="#1a1a1a">fractures</text>
+  <text x="945" y="155.0" font-size="13" fill="#1a1a1a">Along</text>
+  <text x="945" y="170.0" font-size="13" fill="#1a1a1a">fractures</text>
+</svg>
