@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 580" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Depths from distant stations against catalog depths for 33 earthquakes</title>
+  <desc id="d">Redrawn from Figure E.11 of the draft thesis using the values in its Table E.2. Each of 33 Southern California earthquakes is a dot, with the catalog depth from the dense local network on the horizontal axis and the depth from the time-frequency correlation method on the vertical axis, both from 0 to 17 km. The dots fall close to a dashed line of perfect agreement, inside a shaded band 2 km either side of it, except one: catalog 15.8 km, method 12.5 km. A solid best-fit line, R squared 0.93, sits slightly above the dashed line for shallow earthquakes and below it for the deepest ones. Earthquake 28, catalog 7.6 km and method 6.1 km, is circled.</desc>
+  <rect width="600" height="580" fill="#ffffff"/>
+  <!-- x = 90 + 470*cat/17; y = 500 - 470*tfc/17 -->
+  <polygon points="90.0,444.70588235294116 504.70588235294116,30.0 560.0,30.0 560.0,85.29411764705884 145.29411764705884,500.0 90.0,500.0" fill="#eef1f5"/>
+  <text x="80" y="505.0" font-size="14" fill="#555" text-anchor="end">0</text>
+  <line x1="90.0" y1="500" x2="90.0" y2="505" stroke="#555" stroke-width="1"/>
+  <text x="90.0" y="524" font-size="14" fill="#555" text-anchor="middle">0</text>
+  <line x1="90" y1="361.8" x2="560" y2="361.8" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="80" y="366.8" font-size="14" fill="#555" text-anchor="end">5</text>
+  <line x1="228.2" y1="500" x2="228.2" y2="505" stroke="#555" stroke-width="1"/>
+  <text x="228.2" y="524" font-size="14" fill="#555" text-anchor="middle">5</text>
+  <line x1="90" y1="223.5" x2="560" y2="223.5" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="80" y="228.5" font-size="14" fill="#555" text-anchor="end">10</text>
+  <line x1="366.5" y1="500" x2="366.5" y2="505" stroke="#555" stroke-width="1"/>
+  <text x="366.5" y="524" font-size="14" fill="#555" text-anchor="middle">10</text>
+  <line x1="90" y1="85.3" x2="560" y2="85.3" stroke="#e3e3e3" stroke-width="1"/>
+  <text x="80" y="90.3" font-size="14" fill="#555" text-anchor="end">15</text>
+  <line x1="504.7" y1="500" x2="504.7" y2="505" stroke="#555" stroke-width="1"/>
+  <text x="504.7" y="524" font-size="14" fill="#555" text-anchor="middle">15</text>
+  <line x1="90" y1="500" x2="560" y2="500" stroke="#555" stroke-width="1"/>
+  <line x1="90" y1="500" x2="90" y2="30" stroke="#555" stroke-width="1"/>
+  <text x="325.0" y="556" font-size="16" fill="#1a1a1a" text-anchor="middle">Catalog depth, dense local network (km)</text>
+  <text transform="translate(34 265.0) rotate(-90)" font-size="16" fill="#1a1a1a" text-anchor="middle">Depth from distant stations (km)</text>
+  <line x1="90.0" y1="500.0" x2="560.0" y2="30.0" stroke="#555" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <line x1="131.5" y1="439.5" x2="546.2" y2="76.8" stroke="#1f5fa8" stroke-width="2.5"/>
+  <circle cx="330.5" cy="314.8" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="217.2" cy="350.7" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="172.9" cy="419.8" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="526.8" cy="154.4" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="300.1" cy="253.9" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="352.6" cy="187.6" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="507.5" cy="124.0" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="446.6" cy="190.4" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="186.8" cy="386.6" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="222.7" cy="347.9" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="150.8" cy="455.8" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="206.1" cy="378.4" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="482.6" cy="118.5" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="410.7" cy="165.5" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="145.3" cy="444.7" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="360.9" cy="259.5" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="289.1" cy="300.9" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="394.1" cy="162.7" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="148.1" cy="441.9" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="333.3" cy="242.9" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="532.4" cy="90.8" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="261.4" cy="303.7" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="333.3" cy="278.8" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="468.8" cy="137.8" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="255.9" cy="317.5" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="421.8" cy="173.8" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="515.8" cy="129.5" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="300.1" cy="331.4" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="178.5" cy="364.5" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="438.4" cy="129.5" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="275.2" cy="312.0" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="239.3" cy="381.1" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="380.3" cy="212.5" r="5.5" fill="#1a1a1a" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="300.1" cy="331.4" r="11" fill="none" stroke="#d62728" stroke-width="2"/>
+  <text x="314.1" y="351.4" font-size="14" fill="#d62728">#28</text>
+  <line x1="110" y1="60" x2="145" y2="60" stroke="#555" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="153" y="65" font-size="14" fill="#1a1a1a">Perfect agreement</text>
+  <rect x="110" y="78" width="35" height="14" fill="#eef1f5" stroke="#c9d1db"/>
+  <text x="153" y="90" font-size="14" fill="#1a1a1a">Within 2 km (catalog uncertainty)</text>
+  <line x1="110" y1="110" x2="145" y2="110" stroke="#1f5fa8" stroke-width="2.5"/>
+  <text x="153" y="115" font-size="14" fill="#1a1a1a">Best fit, R² = 0.93</text>
+</svg>
