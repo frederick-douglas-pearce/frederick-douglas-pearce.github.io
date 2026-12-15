@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Direct wave and surface echo from a shallow earthquake, recorded far away</title>
+  <desc id="d">Redrawn from Figure E.1 of the draft thesis, not to scale. A cross-section through the crust, with the mantle below it. A red star marks a shallow earthquake at depth D below the surface. A solid line, Pg, leaves the earthquake heading down, travels through the crust and comes back up to three blue station triangles at the surface, 300 to 1000 km away. A dashed line, pPg, first goes straight up to the surface, bounces off it, and then follows almost the same path to the stations. Small dark patches scattered through the crust stand for the rock variations that scatter both waves on the way.</desc>
+  <rect width="700" height="440" fill="#ffffff"/>
+
+  <!-- Earth layers. Surface at y = 120, Moho at y = 300. -->
+  <rect x="20" y="120" width="660" height="180" fill="#f6ecd2"/>
+  <rect x="20" y="300" width="660" height="70" fill="#d9b48f"/>
+  <line x1="20" y1="120" x2="680" y2="120" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="20" y1="300" x2="680" y2="300" stroke="#8a6a4a" stroke-width="1.5"/>
+  <text x="34" y="288" font-size="17" fill="#1a1a1a">Crust</text>
+  <text x="34" y="345" font-size="17" fill="#1a1a1a">Mantle</text>
+
+  <!-- Scatterers: small rock variations through the crust. -->
+  <g fill="#8a7a66">
+    <ellipse cx="225" cy="170" rx="7" ry="4" transform="rotate(20 225 170)"/>
+    <ellipse cx="290" cy="215" rx="6" ry="4" transform="rotate(-30 290 215)"/>
+    <ellipse cx="250" cy="270" rx="7" ry="3.5" transform="rotate(10 250 270)"/>
+    <ellipse cx="345" cy="150" rx="6" ry="4" transform="rotate(45 345 150)"/>
+    <ellipse cx="400" cy="205" rx="7" ry="4" transform="rotate(-15 400 205)"/>
+    <ellipse cx="330" cy="285" rx="6" ry="3.5" transform="rotate(25 330 285)"/>
+    <ellipse cx="455" cy="160" rx="6" ry="4" transform="rotate(-40 455 160)"/>
+    <ellipse cx="480" cy="225" rx="7" ry="4" transform="rotate(30 480 225)"/>
+    <ellipse cx="420" cy="283" rx="6" ry="3.5" transform="rotate(-10 420 283)"/>
+    <ellipse cx="540" cy="185" rx="6" ry="4" transform="rotate(15 540 185)"/>
+    <ellipse cx="520" cy="268" rx="6" ry="3.5" transform="rotate(-25 520 268)"/>
+    <ellipse cx="585" cy="230" rx="7" ry="4" transform="rotate(35 585 230)"/>
+    <ellipse cx="190" cy="225" rx="6" ry="3.5" transform="rotate(-20 190 225)"/>
+  </g>
+  <text x="400" y="178" font-size="15" fill="#5a4a36" text-anchor="middle" font-style="italic">scattering in the crust</text>
+
+  <!-- Rays. Pg direct (solid); pPg bounces off the surface first (dashed). -->
+  <path d="M110,165 C190,300 525,320 628,121" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+  <path d="M110,165 L124,121 C205,300 525,330 636,121" fill="none" stroke="#b8500f" stroke-width="3" stroke-dasharray="9 6"/>
+  <text x="140" y="262" font-size="18" font-weight="600" fill="#1a1a1a">Pg</text>
+  <text x="132" y="110" font-size="18" font-weight="600" fill="#b8500f">pPg</text>
+
+  <!-- Earthquake and depth. -->
+  <line x1="78" y1="124" x2="78" y2="161" stroke="#1a1a1a" stroke-width="1.5"/>
+  <path d="M78,121 L73,130 L83,130 Z" fill="#1a1a1a"/>
+  <path d="M78,165 L73,156 L83,156 Z" fill="#1a1a1a"/>
+  <text x="58" y="150" font-size="18" font-weight="600" fill="#1a1a1a">D</text>
+  <path d="M110,151 L113.3,160.4 L123.3,160.7 L115.4,166.8 L118.2,176.4 L110,170.8 L101.8,176.4 L104.6,166.8 L96.7,160.7 L106.7,160.4 Z" fill="#d62728" stroke="#1a1a1a" stroke-width="1"/>
+
+  <!-- Distant stations. -->
+  <g fill="#1f5fa8" stroke="#1a1a1a" stroke-width="1">
+    <path d="M592,98 L612,98 L602,119 Z"/>
+    <path d="M622,98 L642,98 L632,119 Z"/>
+    <path d="M652,98 L672,98 L662,119 Z"/>
+  </g>
+  <text x="632" y="88" font-size="16" fill="#1a1a1a" text-anchor="middle">Stations</text>
+
+  <!-- Distance. -->
+  <line x1="114" y1="50" x2="626" y2="50" stroke="#1a1a1a" stroke-width="1.5"/>
+  <path d="M110,50 L120,45 L120,55 Z" fill="#1a1a1a"/>
+  <path d="M630,50 L620,45 L620,55 Z" fill="#1a1a1a"/>
+  <line x1="110" y1="42" x2="110" y2="58" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="370" y="38" font-size="17" fill="#1a1a1a" text-anchor="middle">300 to 1000 km</text>
+
+  <!-- Legend. -->
+  <line x1="40" y1="405" x2="80" y2="405" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="90" y="411" font-size="16" fill="#1a1a1a">Pg: direct wave</text>
+  <line x1="270" y1="405" x2="310" y2="405" stroke="#b8500f" stroke-width="3" stroke-dasharray="9 6"/>
+  <text x="320" y="411" font-size="16" fill="#1a1a1a">pPg: echo off the surface, arrives later</text>
+</svg>
