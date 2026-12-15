@@ -64,6 +64,6 @@ Earthquake #28, a magnitude 4.6 under Chatsworth in Los Angeles' San Fernando Va
 - On real data the echo peak was weak, much weaker than in the synthetic tests, so picking it took judgment.
 - The catalog depths aren't exact either; agreement within 2 km is about as close as this comparison can show. Explosions, whose depths are known, would make a sharper test.
 - The method assumes the echo has the same strength and polarity, relative to the direct wave, at every station in the group. An earthquake radiates in a four-lobed pattern, with opposite polarity in neighboring lobes, so that only holds over a limited range of directions. That is why each station group was kept narrow, and a group that straddles a polarity change would partly cancel its own echo. An explosion pushes out about equally in every direction, so it doesn't have this problem.
-- The test covered 33 earthquakes in one region, used only the vertical component of motion, and assumed the echo traveled straight up and back through a velocity model.
+- The test covered 33 earthquakes in one region, used only the vertical component of motion, and assumed the echo traveled straight up and back through a known velocity model.
 
 The draft also proposed applying the same approach to other echoes, such as the shear-wave echo, and checking the delays against each other to reduce the uncertainty in each pick.
