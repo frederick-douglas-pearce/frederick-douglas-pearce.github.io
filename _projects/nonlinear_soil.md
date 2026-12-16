@@ -4,7 +4,7 @@ title: Nonlinear Soil Response
 description: Measuring how soil softens under earthquake-strength shaking, in the field instead of the lab
 img: assets/img/nonlinear_soil_setup.svg
 og_image: https://frederick-douglas-pearce.github.io/assets/img/nonlinear_soil-og.png
-importance: 1
+importance: 2
 category: research
 ---
 
