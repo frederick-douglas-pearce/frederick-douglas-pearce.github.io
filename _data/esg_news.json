@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:00:23.166757+00:00",
+  "generated_at": "2026-12-16T15:00:24.014839+00:00",
   "total_articles": 471,
   "brands": [
     "361 Degrees",
@@ -32,23 +32,13 @@
   "categories": ["digital_transformation", "environmental", "governance", "social"],
   "scorecard": {
     "period_days": 14,
-    "period_start": "2026-12-01",
-    "period_end": "2026-12-15",
-    "articles_in_period": 5,
-    "articles_after_dedup": 5,
+    "period_start": "2026-12-02",
+    "period_end": "2026-12-16",
+    "articles_in_period": 3,
+    "articles_after_dedup": 3,
     "duplicates_removed": 0,
     "top_brands": [
       {
-        "brand": "Decathlon",
-        "total": 2,
-        "environmental": 1,
-        "social": 1,
-        "governance": 0,
-        "digital_transformation": 0,
-        "article_count": 2,
-        "medal": "gold"
-      },
-      {
         "brand": "Nike",
         "total": 2,
         "environmental": 0,
@@ -57,23 +47,22 @@
         "digital_transformation": 0,
         "article_count": 1,
         "medal": "gold"
+      },
+      {
+        "brand": "Decathlon",
+        "total": 1,
+        "environmental": 1,
+        "social": 0,
+        "governance": 0,
+        "digital_transformation": 0,
+        "article_count": 1,
+        "medal": "silver"
       }
     ],
     "bottom_brands": [
-      { "brand": "Lululemon", "total": -1, "environmental": 0, "social": -1, "governance": 0, "digital_transformation": 0, "article_count": 1 },
-      { "brand": "New Balance", "total": -1, "environmental": 0, "social": 0, "governance": 0, "digital_transformation": -1, "article_count": 1 }
+      { "brand": "Lululemon", "total": -1, "environmental": 0, "social": -1, "governance": 0, "digital_transformation": 0, "article_count": 1 }
     ],
     "all_brand_scores": [
-      {
-        "brand": "Decathlon",
-        "total": 2,
-        "environmental": 1,
-        "social": 1,
-        "governance": 0,
-        "digital_transformation": 0,
-        "article_count": 2,
-        "medal": "gold"
-      },
       {
         "brand": "Nike",
         "total": 2,
@@ -84,8 +73,17 @@
         "article_count": 1,
         "medal": "gold"
       },
-      { "brand": "Lululemon", "total": -1, "environmental": 0, "social": -1, "governance": 0, "digital_transformation": 0, "article_count": 1 },
-      { "brand": "New Balance", "total": -1, "environmental": 0, "social": 0, "governance": 0, "digital_transformation": -1, "article_count": 1 }
+      {
+        "brand": "Decathlon",
+        "total": 1,
+        "environmental": 1,
+        "social": 0,
+        "governance": 0,
+        "digital_transformation": 0,
+        "article_count": 1,
+        "medal": "silver"
+      },
+      { "brand": "Lululemon", "total": -1, "environmental": 0, "social": -1, "governance": 0, "digital_transformation": 0, "article_count": 1 }
     ]
   },
   "articles": [
