@@ -4,7 +4,7 @@ title: Seismic Fracture Detection
 description: Using the seismic energy that rock fractures scatter to tell how far apart they are
 img: assets/img/fracture_scattering_model.svg
 og_image: https://frederick-douglas-pearce.github.io/assets/img/fracture_scattering-og.png
-importance: 4
+importance: 5
 category: research
 ---
 

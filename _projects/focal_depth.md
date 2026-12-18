@@ -4,7 +4,7 @@ title: Earthquake Depth from Distant Stations
 description: Finding how deep an earthquake started from the echo hidden in recordings hundreds of kilometers away
 img: assets/img/focal_depth_schematic.svg
 og_image: https://frederick-douglas-pearce.github.io/assets/img/focal_depth-og.png
-importance: 3
+importance: 4
 category: research
 ---
 
