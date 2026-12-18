@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T15:00:23.631157+00:00",
-  "total_articles": 472,
+  "generated_at": "2026-12-18T15:00:24.413796+00:00",
+  "total_articles": 475,
   "brands": [
     "361 Degrees",
     "ASICS",
@@ -32,22 +32,12 @@
   "categories": ["digital_transformation", "environmental", "governance", "social"],
   "scorecard": {
     "period_days": 14,
-    "period_start": "2026-12-03",
-    "period_end": "2026-12-17",
-    "articles_in_period": 4,
-    "articles_after_dedup": 4,
-    "duplicates_removed": 0,
+    "period_start": "2026-12-04",
+    "period_end": "2026-12-18",
+    "articles_in_period": 7,
+    "articles_after_dedup": 5,
+    "duplicates_removed": 2,
     "top_brands": [
-      {
-        "brand": "Nike",
-        "total": 2,
-        "environmental": 0,
-        "social": 2,
-        "governance": 0,
-        "digital_transformation": 0,
-        "article_count": 1,
-        "medal": "gold"
-      },
       {
         "brand": "Decathlon",
         "total": 1,
@@ -56,7 +46,17 @@
         "governance": 0,
         "digital_transformation": 0,
         "article_count": 1,
-        "medal": "silver"
+        "medal": "gold"
+      },
+      {
+        "brand": "Nike",
+        "total": 1,
+        "environmental": 0,
+        "social": 1,
+        "governance": 0,
+        "digital_transformation": 0,
+        "article_count": 2,
+        "medal": "gold"
       }
     ],
     "bottom_brands": [
@@ -64,16 +64,6 @@
     ],
     "all_brand_scores": [
       {
-        "brand": "Nike",
-        "total": 2,
-        "environmental": 0,
-        "social": 2,
-        "governance": 0,
-        "digital_transformation": 0,
-        "article_count": 1,
-        "medal": "gold"
-      },
-      {
         "brand": "Decathlon",
         "total": 1,
         "environmental": 1,
@@ -81,12 +71,151 @@
         "governance": 0,
         "digital_transformation": 0,
         "article_count": 1,
-        "medal": "silver"
+        "medal": "gold"
+      },
+      {
+        "brand": "Nike",
+        "total": 1,
+        "environmental": 0,
+        "social": 1,
+        "governance": 0,
+        "digital_transformation": 0,
+        "article_count": 2,
+        "medal": "gold"
       },
       { "brand": "Lululemon", "total": -1, "environmental": 0, "social": -2, "governance": 1, "digital_transformation": 0, "article_count": 2 }
     ]
   },
   "articles": [
+    {
+      "id": "6ff4ed2f-8e83-431e-9255-cce5c22a15bb",
+      "title": "Nike posts another sales miss after softness extends to sports",
+      "url": "https://www.moneycontrol.com/news/business/nike-posts-another-sales-miss-after-softness-extends-to-sports-14106584.html",
+      "source_name": "Moneycontrol",
+      "published_at": "2026-12-18T01:44:58+00:00",
+      "published_date": "2026-12-18",
+      "brands": ["Nike"],
+      "categories": ["social"],
+      "brand_details": [
+        {
+          "brand": "Nike",
+          "categories": {
+            "environmental": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "social": { "applies": true, "sentiment": -1, "sentiment_label": "negative" },
+            "governance": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "digital_transformation": { "applies": false, "sentiment": null, "sentiment_label": null }
+          },
+          "evidence": [
+            {
+              "category": "social",
+              "excerpt": "The plan, which he unveiled in September, is expected to save Nike $2.5 billion over the next five years.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9998317032307316,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...Hill has announced cuts to Nike’s workforce and changes to its structure. The plan, which he unveiled in September, is expected to save Nike $2.5 billion over the next five years. BMO Capital Markets analysis suggests Nike was among the retailers that struggled on Black Friday, while Bloomberg Intelligence noted that store visits to footwear retailers were weak...."
+            },
+            {
+              "category": "social",
+              "excerpt": "Hill has announced cuts to Nike’s workforce and changes to its structure.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9997696409213069,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...He added that Nike is “prioritizing quality of revenue over volume” — indicating the company will focus on full-price sales over discounted merchandise. The company expects more pressure from tariffs, but said that’s been incorporated into its full-year guidance, which it reaffirmed from the previous quarter. Hill has announced cuts to Nike’s workforce and changes to its structure. The plan, which he unveiled in September, is expected to save Nike $2.5 billion over the next five years...."
+            }
+          ],
+          "confidence": 0.6,
+          "reasoning": "The article is a financial report on Nike's fiscal second-quarter sales miss, stock decline and analyst reaction, with CEO and analyst commentary on the turnaround. It also reports Hill's announced workforce cuts and restructuring, which the company carried out, and a shipment-delay disruption. The workforce cuts are job cuts the brand announced, so the article is substantive business content with Social content; the financial analysis itself carries no ESG category."
+        }
+      ]
+    },
+    {
+      "id": "ab09ee86-43f0-4c06-815c-c561f5fd5b48",
+      "title": "Nike misses forecasts again as sales slump weighs on recovery",
+      "url": "https://www.newsbreak.com/dpa-2102879/5076930478830-nike-misses-forecasts-again-as-sales-slump-weighs-on-recovery",
+      "source_name": "Newsbreak",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "published_date": "2026-12-18",
+      "brands": ["Nike"],
+      "categories": ["social"],
+      "brand_details": [
+        {
+          "brand": "Nike",
+          "categories": {
+            "environmental": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "social": { "applies": true, "sentiment": -1, "sentiment_label": "negative" },
+            "governance": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "digital_transformation": { "applies": false, "sentiment": null, "sentiment_label": null }
+          },
+          "evidence": [
+            {
+              "category": "social",
+              "excerpt": "Around three months ago, Nike announced a restructuring programme aimed at saving $2.5 billion over the coming years.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9999232020309442,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...Net profit dropped 31% to $543 million. Nike shares fell by more than 2% at times in after-hours trading. Around three months ago, Nike announced a restructuring programme aimed at saving $2.5 billion over the coming years. The measures will also include job cuts, chief executive Elliott Hill said at the time...."
+            },
+            {
+              "category": "social",
+              "excerpt": "The measures will also include job cuts, chief executive Elliott Hill said at the time.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9978164608854004,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...Around three months ago, Nike announced a restructuring programme aimed at saving $2.5 billion over the coming years. The measures will also include job cuts, chief executive Elliott Hill said at the time. The company has recorded growth in some areas, including running products, but continued weakness in China is weighing on the US company's performance...."
+            }
+          ],
+          "confidence": 0.75,
+          "reasoning": "The article reports Nike's quarterly revenue and profit decline and its outlook, which is financial coverage. It also reports a restructuring programme announced about three months earlier that includes job cuts announced by the chief executive, which is ESG-relevant workforce news, so the brand is business."
+        }
+      ]
+    },
+    {
+      "id": "075ad49d-313a-4ed0-b921-7b556b49194b",
+      "title": "Nike is set to report earnings after the bell. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "source_name": "Cnbc",
+      "published_at": "2026-12-17T17:00:01+00:00",
+      "published_date": "2026-12-17",
+      "brands": ["Nike"],
+      "categories": ["social"],
+      "brand_details": [
+        {
+          "brand": "Nike",
+          "categories": {
+            "environmental": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "social": { "applies": true, "sentiment": -1, "sentiment_label": "negative" },
+            "governance": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "digital_transformation": { "applies": false, "sentiment": null, "sentiment_label": null }
+          },
+          "evidence": [
+            {
+              "category": "social",
+              "excerpt": "as it reported its fiscal first-quarter earnings, Nike announced a restructuring, which resulted in its third round of layoffs announced this year",
+              "relevance_score": 0.8741442487134823,
+              "rerank_score": 0.9997178193460449,
+              "match_method": "combined",
+              "confidence": "high",
+              "context_snippet": "...The drop in sales comes as Nike tries to pull off a turnaround under Hill. As it reported its fiscal first-quarter earnings, Nike announced a restructuring, which resulted in its third round of layoffs announced this year. The timing for those layoffs has not yet been announced."
+            },
+            {
+              "category": "social",
+              "excerpt": "The timing for those layoffs has not yet been announced.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9897138592820852,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...As it reported its fiscal first-quarter earnings, Nike announced a restructuring, which resulted in its third round of layoffs announced this year. The timing for those layoffs has not yet been announced."
+            }
+          ],
+          "confidence": 0.8,
+          "reasoning": "The article is a financial preview and results report on Nike: quarterly earnings and revenue against expectations, reaffirmed guidance, CEO commentary on strategy and execution, and analysis of segment declines. It also reports a restructuring with a third round of layoffs announced this year, and job cuts the company carries out are Social content, so this is business news with ESG content."
+        }
+      ]
+    },
     {
       "id": "f1b47c8b-bc0d-4a81-8c78-a3e31c23a060",
       "title": "Lululemon founder’s comments risk compounding its business woes",
@@ -2374,24 +2503,6 @@
           },
           "evidence": [
             {
-              "category": "social",
-              "excerpt": "We're sorry. We understand why this image is deeply upsetting and recognize that we got this wrong.",
-              "relevance_score": 0.7497041452353711,
-              "rerank_score": 0.9998037889134572,
-              "match_method": "combined",
-              "confidence": "high",
-              "context_snippet": "In response to the mounting public pressure and the pointed criticism, Converse promptly removed the contentious advertisement from all its social media platforms and other distribution channels. The ..."
-            },
-            {
-              "category": "social",
-              "excerpt": "Critics argued that the ensemble and composition created a disturbing visual parallel, suggesting a resemblance to a hooded Klansman and the dangling feet of a lynching victim",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9991970132211327,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "...The controversial advertisement, swiftly removed from Converse’s digital channels, depicted Karina holding a pair of black high-top shoes under a distinct star-shaped spotlight while adorned in a long white skirt. Critics argued that the ensemble and composition created a disturbing visual parallel, suggesting a resemblance to a hooded Klansman and the dangling feet of a lynching victim, prompting the brand to issue an apology. Controversial imagery draws sharp condemnation"
-            },
-            {
               "category": "governance",
               "excerpt": "Establishment of robust safeguards to ensure that imagery invoking the Ku Klux Klan or the lynching of Black people is never approved again.",
               "relevance_score": 1.0,
@@ -2408,6 +2519,24 @@
               "match_method": "exact",
               "confidence": "high",
               "context_snippet": "Identification of all individuals responsible for the campaign’s development and approval. Commissioning of an independent investigation into the incident. Disclosure of the internal processes that led to the campaign’s launch...."
+            },
+            {
+              "category": "social",
+              "excerpt": "We're sorry. We understand why this image is deeply upsetting and recognize that we got this wrong.",
+              "relevance_score": 0.7497041452353711,
+              "rerank_score": 0.9998037889134572,
+              "match_method": "combined",
+              "confidence": "high",
+              "context_snippet": "In response to the mounting public pressure and the pointed criticism, Converse promptly removed the contentious advertisement from all its social media platforms and other distribution channels. The ..."
+            },
+            {
+              "category": "social",
+              "excerpt": "Critics argued that the ensemble and composition created a disturbing visual parallel, suggesting a resemblance to a hooded Klansman and the dangling feet of a lynching victim",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9991970132211327,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...The controversial advertisement, swiftly removed from Converse’s digital channels, depicted Karina holding a pair of black high-top shoes under a distinct star-shaped spotlight while adorned in a long white skirt. Critics argued that the ensemble and composition created a disturbing visual parallel, suggesting a resemblance to a hooded Klansman and the dangling feet of a lynching victim, prompting the brand to issue an apology. Controversial imagery draws sharp condemnation"
             }
           ],
           "confidence": 0.7,
@@ -3118,6 +3247,15 @@
           },
           "evidence": [
             {
+              "category": "governance",
+              "excerpt": "Nike shareholders have rejected a proposal urging more transparency on its climate goals",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9999759638410078,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "NEW YORK: Nike shareholders have rejected a proposal urging more transparency on its climate goals, including disclosing details on how the sportswear maker intends to reach emissions-reduction targets, the company says. The shareholder resolution resurfaced questions about the extent to which Nike, which for decades has positioned itself as a climate leader, is prioritising its environmental targets as it faces financial strain, US political pressure and global regulatory scrutiny of misleading environmental claims."
+            },
+            {
               "category": "environmental",
               "excerpt": "Nike shareholders have rejected a proposal urging more transparency on its climate goals, including disclosing details on how the sportswear maker intends to reach emissions-reduction targets",
               "relevance_score": 1.0,
@@ -3131,15 +3269,6 @@
               "excerpt": "the extent to which Nike, which for decades has positioned itself as a climate leader, is prioritising its environmental targets as it faces financial strain",
               "relevance_score": 1.0,
               "rerank_score": 0.999785740971731,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "NEW YORK: Nike shareholders have rejected a proposal urging more transparency on its climate goals, including disclosing details on how the sportswear maker intends to reach emissions-reduction targets, the company says. The shareholder resolution resurfaced questions about the extent to which Nike, which for decades has positioned itself as a climate leader, is prioritising its environmental targets as it faces financial strain, US political pressure and global regulatory scrutiny of misleading environmental claims."
-            },
-            {
-              "category": "governance",
-              "excerpt": "Nike shareholders have rejected a proposal urging more transparency on its climate goals",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9999759638410078,
               "match_method": "exact",
               "confidence": "high",
               "context_snippet": "NEW YORK: Nike shareholders have rejected a proposal urging more transparency on its climate goals, including disclosing details on how the sportswear maker intends to reach emissions-reduction targets, the company says. The shareholder resolution resurfaced questions about the extent to which Nike, which for decades has positioned itself as a climate leader, is prioritising its environmental targets as it faces financial strain, US political pressure and global regulatory scrutiny of misleading environmental claims."
@@ -3170,24 +3299,6 @@
           },
           "evidence": [
             {
-              "category": "governance",
-              "excerpt": "Norway's wealth fund had said it would vote against executives' compensation, arguing that Nike's board \"should ensure that all benefits have a clear business rationale.\"",
-              "relevance_score": 0.8671972879837222,
-              "rerank_score": 0.9996871528106197,
-              "match_method": "combined",
-              "confidence": "high",
-              "context_snippet": "Nike’s board urged shareholders to vote against the proposal, arguing in a filing that the company remains committed to reducing greenhouse gas emissions and management is “best positioned to determin..."
-            },
-            {
-              "category": "governance",
-              "excerpt": "Proxy advisers Glass Lewis and Institutional Shareholder Services had recommended voting against the compensation packages.",
-              "relevance_score": 1.0,
-              "rerank_score": 0.999364919833518,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "...Norway’s wealth fund had ​said it ‌would vote against executives’ compensation, arguing that Nike’s board “should ensure ​that all benefits ⁠have a clear business rationale.” Proxy advisers Glass Lewis and Institutional Shareholder Services had recommended voting against the compensation packages. A proposal from a group of conservative investors urging Nike to exclude gender-transition surgery for minors in employee health plans also failed to pass...."
-            },
-            {
               "category": "environmental",
               "excerpt": "Nike shareholders have rejected a proposal urging more transparency on its climate goals, including disclosing details on how the sportswear maker intends to reach emissions-reduction targets",
               "relevance_score": 1.0,
@@ -3204,6 +3315,24 @@
               "match_method": "combined",
               "confidence": "high",
               "context_snippet": "The ⁠company, which has a market capitalization of about $56 billion, did not release shareholder vote tallies.\n\nNorway’s wealth fund, Nike’s 11th-biggest shareholder according to LSEG data, this week..."
+            },
+            {
+              "category": "governance",
+              "excerpt": "Norway's wealth fund had said it would vote against executives' compensation, arguing that Nike's board \"should ensure that all benefits have a clear business rationale.\"",
+              "relevance_score": 0.8671972879837222,
+              "rerank_score": 0.9996871528106197,
+              "match_method": "combined",
+              "confidence": "high",
+              "context_snippet": "Nike’s board urged shareholders to vote against the proposal, arguing in a filing that the company remains committed to reducing greenhouse gas emissions and management is “best positioned to determin..."
+            },
+            {
+              "category": "governance",
+              "excerpt": "Proxy advisers Glass Lewis and Institutional Shareholder Services had recommended voting against the compensation packages.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.999364919833518,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...Norway’s wealth fund had ​said it ‌would vote against executives’ compensation, arguing that Nike’s board “should ensure ​that all benefits ⁠have a clear business rationale.” Proxy advisers Glass Lewis and Institutional Shareholder Services had recommended voting against the compensation packages. A proposal from a group of conservative investors urging Nike to exclude gender-transition surgery for minors in employee health plans also failed to pass...."
             }
           ],
           "confidence": 0.7,
@@ -4049,24 +4178,6 @@
           },
           "evidence": [
             {
-              "category": "governance",
-              "excerpt": "It was unclear if Nike had provided all of the information the EEOC had demanded.",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9998630011476548,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "The subpoena enforcement action against Nike offered a glimpse into an EEOC investigation into a charge, a process that normally remains confidential unless it results in fines, settlements, legal action or other public actions. The EEOC has sought data on Nike’s employment decisions dating back years, including its criteria for selecting employees for layoffs, how it tracks and uses worker race and ethnicity data, and information about programs that allegedly provided race-restricted mentoring, leadership or career development opportunities, according to court documents. It was unclear if Nike had provided all of the information the EEOC had demanded."
-            },
-            {
-              "category": "governance",
-              "excerpt": "the company has complied with requests for information",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9994484949425934,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "By ALEXANDRA OLSON\n\nNEW YORK (AP) — A federal civil rights agency is dropping a subpoena enforcement action against Nike, saying the company has complied with requests for information as part of an investigation into the sportswear giant’s diversity and inclusion policies. The Equal Employment Opportunity Commission filed the motion to dismiss in Missouri federal court Wednesday, seven months after asking the court to order Nike to fully comply with the subpoena...."
-            },
-            {
               "category": "social",
               "excerpt": "the investigation into the sportswear giant’s diversity and inclusion policies",
               "relevance_score": 0.7629738678836162,
@@ -4083,6 +4194,24 @@
               "match_method": "exact",
               "confidence": "high",
               "context_snippet": "...The investigation against Nike, however, did not stem from a worker charge but from a complaint that Lucas filed herself in May 2024, alleging that the company was discriminating against white employees. Her charge cited Nike’s publicly shared information about mentorship and other programs designed to foster diversity, data showing it had increased the number of minorities in its leadership ranks and its publicly stated goal of achieving 35% representation of racial and ethnic minorities in its corporate workforce by 2025."
+            },
+            {
+              "category": "governance",
+              "excerpt": "It was unclear if Nike had provided all of the information the EEOC had demanded.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9998630011476548,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "The subpoena enforcement action against Nike offered a glimpse into an EEOC investigation into a charge, a process that normally remains confidential unless it results in fines, settlements, legal action or other public actions. The EEOC has sought data on Nike’s employment decisions dating back years, including its criteria for selecting employees for layoffs, how it tracks and uses worker race and ethnicity data, and information about programs that allegedly provided race-restricted mentoring, leadership or career development opportunities, according to court documents. It was unclear if Nike had provided all of the information the EEOC had demanded."
+            },
+            {
+              "category": "governance",
+              "excerpt": "the company has complied with requests for information",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9994484949425934,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "By ALEXANDRA OLSON\n\nNEW YORK (AP) — A federal civil rights agency is dropping a subpoena enforcement action against Nike, saying the company has complied with requests for information as part of an investigation into the sportswear giant’s diversity and inclusion policies. The Equal Employment Opportunity Commission filed the motion to dismiss in Missouri federal court Wednesday, seven months after asking the court to order Nike to fully comply with the subpoena...."
             }
           ],
           "confidence": 0.7,
@@ -4110,24 +4239,6 @@
           },
           "evidence": [
             {
-              "category": "governance",
-              "excerpt": "In February, the company called the court action a \"surprising and unusual escalation,\" saying it had handed over thousands of pages of information to the EEOC and was in the process of sharing more.",
-              "relevance_score": 0.8943261574256749,
-              "rerank_score": 0.999920578680314,
-              "match_method": "combined",
-              "confidence": "high",
-              "context_snippet": "In February, the company called the court action a “surprising and unusual escalation,” saying it had handed over thousands of pages of information to the EEOC and was in the process of sharing more. In court filings, Nike called many of the requests overly broad and burdensome, saying they amounted to a “fishing expedition” for “information about every employment decision in the “idle hope that evidence of wrongdoing might be uncovered for one of them.”..."
-            },
-            {
-              "category": "governance",
-              "excerpt": "The EEOC has sought data on Nike's employment decisions dating back years, including its criteria for selecting employees for layoffs, how it tracks and uses worker race and ethnicity data, and information about programs that allegedly provided race-restricted mentoring, leadership or career development opportunities, according to court documents.",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9997635172103537,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "The subpoena enforcement action against Nike offered a glimpse into an EEOC investigation into a charge, a process that normally remains confidential unless it results in fines, settlements, legal action or other public actions. The EEOC has sought data on Nike's employment decisions dating back years, including its criteria for selecting employees for layoffs, how it tracks and uses worker race and ethnicity data, and information about programs that allegedly provided race-restricted mentoring, leadership or career development opportunities, according to court documents. It was unclear if Nike had provided all of the information the EEOC had demanded."
-            },
-            {
               "category": "social",
               "excerpt": "The Equal Employment Opportunity Commission filed the motion to dismiss in Missouri federal court Wednesday, seven months after asking the court to order Nike to fully comply with the subpoena.",
               "relevance_score": 1.0,
@@ -4144,6 +4255,24 @@
               "match_method": "exact",
               "confidence": "high",
               "context_snippet": "...The EEOC has also filed a lawsuit against The New York Times alleging that the news organization discriminated against a white editor who was rejected for a role that went to a multiracial woman. In December, Lucas posted a social media call-out urging white men to file complaints if they have experienced discrimination based on race or sex. The investigation against Nike, however, did not stem from a worker charge but from a complaint that Lucas filed herself in May 2024, alleging that the company was discriminating against white employees. Her charge cited Nike's publicly shared information about mentorship and other programs designed to foster diversity, data showing it had increased the number of minorities in its leadership ranks and its publicly stated goal of achieving 35% representation of racial and ethnic minorities in its corporate workforce by 2025."
+            },
+            {
+              "category": "governance",
+              "excerpt": "In February, the company called the court action a \"surprising and unusual escalation,\" saying it had handed over thousands of pages of information to the EEOC and was in the process of sharing more.",
+              "relevance_score": 0.8943261574256749,
+              "rerank_score": 0.999920578680314,
+              "match_method": "combined",
+              "confidence": "high",
+              "context_snippet": "In February, the company called the court action a “surprising and unusual escalation,” saying it had handed over thousands of pages of information to the EEOC and was in the process of sharing more. In court filings, Nike called many of the requests overly broad and burdensome, saying they amounted to a “fishing expedition” for “information about every employment decision in the “idle hope that evidence of wrongdoing might be uncovered for one of them.”..."
+            },
+            {
+              "category": "governance",
+              "excerpt": "The EEOC has sought data on Nike's employment decisions dating back years, including its criteria for selecting employees for layoffs, how it tracks and uses worker race and ethnicity data, and information about programs that allegedly provided race-restricted mentoring, leadership or career development opportunities, according to court documents.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9997635172103537,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "The subpoena enforcement action against Nike offered a glimpse into an EEOC investigation into a charge, a process that normally remains confidential unless it results in fines, settlements, legal action or other public actions. The EEOC has sought data on Nike's employment decisions dating back years, including its criteria for selecting employees for layoffs, how it tracks and uses worker race and ethnicity data, and information about programs that allegedly provided race-restricted mentoring, leadership or career development opportunities, according to court documents. It was unclear if Nike had provided all of the information the EEOC had demanded."
             }
           ],
           "confidence": 0.7,
@@ -5523,49 +5652,6 @@
       ]
     },
     {
-      "id": "8ff7fb41-3e7f-45eb-9b70-4cc68a66ba6c",
-      "title": "Ad of the Day : Nike upstages Adidas World Cup",
-      "url": "https://www.thedrum.com/news/ad-of-the-day-nike-upstages-adidas-s-world-cup",
-      "source_name": "thedrum.com",
-      "published_at": "2026-06-05T11:15:00+00:00",
-      "published_date": "2026-06-05",
-      "brands": ["Nike"],
-      "categories": ["social"],
-      "brand_details": [
-        {
-          "brand": "Nike",
-          "categories": {
-            "environmental": { "applies": false, "sentiment": null, "sentiment_label": null },
-            "social": { "applies": true, "sentiment": 1, "sentiment_label": "positive" },
-            "governance": { "applies": false, "sentiment": null, "sentiment_label": null },
-            "digital_transformation": { "applies": false, "sentiment": null, "sentiment_label": null }
-          },
-          "evidence": [
-            {
-              "category": "social",
-              "excerpt": "Toma el Juego, its community-led street football initiative that has hosted more than 100 tournaments across six continents and more than 20 cities.",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9999339649856797,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "...The strategy also reaches well beyond flagship cities. Nike highlighted Toma el Juego, its community-led street football initiative that has hosted more than 100 tournaments across six continents and more than 20 cities. Designed to create pathways from street football to elite competition, the program places creativity and self-expression as the stars of the game...."
-            },
-            {
-              "category": "social",
-              "excerpt": "Designed to create pathways from street football to elite competition, the program places creativity and self-expression as the stars of the game.",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9998311604391327,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "...Nike highlighted Toma el Juego, its community-led street football initiative that has hosted more than 100 tournaments across six continents and more than 20 cities. Designed to create pathways from street football to elite competition, the program places creativity and self-expression as the stars of the game. That emphasis on local communities may be one of the most interesting aspects of Nike’s wider football strategy...."
-            }
-          ],
-          "confidence": 0.5,
-          "reasoning": "The article is a campaign piece on Nike's 'Rip the Script' World Cup ad and its football ecosystem. It gives Nike substantive coverage of Toma el Juego, a community-led street football initiative designed to create pathways from street football to elite competition. The rest is marketing, retail activations and product launches, which carry no ESG category."
-        }
-      ]
-    },
-    {
       "id": "05e8ef12-39b5-47db-a590-95249f1debe0",
       "title": "Lululemon Flubbed the Quarter , and the Founder Wont Say a Bad Word",
       "url": "https://www.fool.com/investing/2026/06/05/lululemon-flubbed-the-quarter-and-the-founder-wont-say-a-bad-word/?source=iedfolrf0000001",
@@ -5605,6 +5691,49 @@
           ],
           "confidence": 0.6,
           "reasoning": "The article reports Lululemon's weak Q1 2026 results and weak Q2 outlook, but it also reports a governance event: a settled proxy fight with founder Chip Wilson that gives him two board seats and a restriction on his public comments, plus a CEO succession running through that fight. Because the governance matter is reported, not just passed over, the content type is business."
+        }
+      ]
+    },
+    {
+      "id": "8ff7fb41-3e7f-45eb-9b70-4cc68a66ba6c",
+      "title": "Ad of the Day : Nike upstages Adidas World Cup",
+      "url": "https://www.thedrum.com/news/ad-of-the-day-nike-upstages-adidas-s-world-cup",
+      "source_name": "thedrum.com",
+      "published_at": "2026-06-05T11:15:00+00:00",
+      "published_date": "2026-06-05",
+      "brands": ["Nike"],
+      "categories": ["social"],
+      "brand_details": [
+        {
+          "brand": "Nike",
+          "categories": {
+            "environmental": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "social": { "applies": true, "sentiment": 1, "sentiment_label": "positive" },
+            "governance": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "digital_transformation": { "applies": false, "sentiment": null, "sentiment_label": null }
+          },
+          "evidence": [
+            {
+              "category": "social",
+              "excerpt": "Toma el Juego, its community-led street football initiative that has hosted more than 100 tournaments across six continents and more than 20 cities.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9999339649856797,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...The strategy also reaches well beyond flagship cities. Nike highlighted Toma el Juego, its community-led street football initiative that has hosted more than 100 tournaments across six continents and more than 20 cities. Designed to create pathways from street football to elite competition, the program places creativity and self-expression as the stars of the game...."
+            },
+            {
+              "category": "social",
+              "excerpt": "Designed to create pathways from street football to elite competition, the program places creativity and self-expression as the stars of the game.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9998311604391327,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...Nike highlighted Toma el Juego, its community-led street football initiative that has hosted more than 100 tournaments across six continents and more than 20 cities. Designed to create pathways from street football to elite competition, the program places creativity and self-expression as the stars of the game. That emphasis on local communities may be one of the most interesting aspects of Nike’s wider football strategy...."
+            }
+          ],
+          "confidence": 0.5,
+          "reasoning": "The article is a campaign piece on Nike's 'Rip the Script' World Cup ad and its football ecosystem. It gives Nike substantive coverage of Toma el Juego, a community-led street football initiative designed to create pathways from street football to elite competition. The rest is marketing, retail activations and product launches, which carry no ESG category."
         }
       ]
     },
@@ -6342,92 +6471,6 @@
       ]
     },
     {
-      "id": "c2c6df9a-c30a-4790-9341-ad5dfb0b7b7f",
-      "title": "Baystreet . ca - Lululemon Strikes Back At Founder Chip Wilson",
-      "url": "http://baystreet.ca/stockstowatch/23316/Lululemon-Strikes-Back-At-Founder-Chip-Wilson",
-      "source_name": "baystreet.ca",
-      "published_at": "2026-05-18T18:45:00+00:00",
-      "published_date": "2026-05-18",
-      "brands": ["Lululemon"],
-      "categories": ["governance"],
-      "brand_details": [
-        {
-          "brand": "Lululemon",
-          "categories": {
-            "environmental": { "applies": false, "sentiment": null, "sentiment_label": null },
-            "social": { "applies": false, "sentiment": null, "sentiment_label": null },
-            "governance": { "applies": true, "sentiment": 0, "sentiment_label": "neutral" },
-            "digital_transformation": { "applies": false, "sentiment": null, "sentiment_label": null }
-          },
-          "evidence": [
-            {
-              "category": "governance",
-              "excerpt": "Now, Lululemon’s board is fighting back, urging shareholders to approve O’Neill as the new CEO, as well as new board nominees at the upcoming annual meeting set for June 25.",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9999644648670845,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "Now, Lululemon’s board is fighting back, urging shareholders to approve O’Neill as the new CEO, as well as new board nominees at the upcoming annual meeting set for June 25. Lululemon’s business has struggled over the past two years with declining sales, product misfires, and tariffs...."
-            },
-            {
-              "category": "governance",
-              "excerpt": "The Vancouver-based athletic wear maker is taking its battle with Wilson public, writing in a letter to shareholders that he has “outdated perspectives” and “troubling conflicts of interest.”",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9999456554171414,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "Lululemon Athletica (LULU) is striking back at founder Chip Wilson, who has been a vocal critic of the Canadian company in recent years. The Vancouver-based athletic wear maker is taking its battle with Wilson public, writing in a letter to shareholders that he has “outdated perspectives” and “troubling conflicts of interest.” The board of directors at Lululemon added that Wilson’s ideas to improve the company will derail its own turnaround plans...."
-            },
-            {
-              "category": "governance",
-              "excerpt": "Settlement talks between Wilson and Lululemon apparently fell apart last week.",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9998953375229932,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "...The board of directors at Lululemon added that Wilson’s ideas to improve the company will derail its own turnaround plans. The shareholder letter is Lululemon’s first public response to Wilson since he launched a proxy battle against the company late last year. Settlement talks between Wilson and Lululemon apparently fell apart last week. In recent months, Wilson has publicly criticized Lululemon’s board of directors, as well as new CEO Heidi O’Neill...."
-            }
-          ],
-          "confidence": 0.85,
-          "reasoning": "The article reports a proxy battle with founder Chip Wilson, the company's letter calling his views 'outdated' and his conflicts 'troubling', failed settlement talks, and the board's push to elect new directors and approve the CEO at the annual meeting. This is a governance contest over board control, so the content is business news with governance content."
-        }
-      ]
-    },
-    {
-      "id": "420346b2-9e72-46df-a60b-885e1f34c4b5",
-      "title": "Lululemon Criticises Chip Wilson , Sets Proxy Vote",
-      "url": "https://www.businessoffashion.com/news/retail/lululemon-criticises-chip-wilson-sets-proxy-vote/",
-      "source_name": "businessoffashion.com",
-      "published_at": "2026-05-18T18:45:00+00:00",
-      "published_date": "2026-05-18",
-      "brands": ["Lululemon"],
-      "categories": ["governance"],
-      "brand_details": [
-        {
-          "brand": "Lululemon",
-          "categories": {
-            "environmental": { "applies": false, "sentiment": null, "sentiment_label": null },
-            "social": { "applies": false, "sentiment": null, "sentiment_label": null },
-            "governance": { "applies": true, "sentiment": 0, "sentiment_label": "neutral" },
-            "digital_transformation": { "applies": false, "sentiment": null, "sentiment_label": null }
-          },
-          "evidence": [
-            {
-              "category": "governance",
-              "excerpt": "Lululemon Athletica Inc. rejected the overtures of founder Chip Wilson to install new board members, and the company set a shareholder vote for next month.",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9999601283669208,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "Lululemon Athletica Inc. rejected the overtures of founder Chip Wilson to install new board members, and the company set a shareholder vote for next month. Please sign in to ensure you can read our agenda-setting intelligence, analysis and advice...."
-            }
-          ],
-          "confidence": 0.7,
-          "reasoning": "The article reports that Lululemon rejected founder Chip Wilson's overtures to install new board members and set a shareholder vote for next month, which is a board-composition and shareholder-activism matter. This is substantive governance news about the company itself."
-        }
-      ]
-    },
-    {
       "id": "0a8527a6-7ac1-4781-819e-b6801594e456",
       "title": "Chip Wilson Issues Statement and Shares Details of Negotiations with lululemon",
       "url": "https://www.prnewswire.com/news-releases/chip-wilson-issues-statement-and-shares-details-of-negotiations-with-lululemon-302775101.html",
@@ -6476,6 +6519,92 @@
           ],
           "confidence": 0.8,
           "reasoning": "The article is a statement from activist shareholder and founder Chip Wilson about a proxy fight and settlement talks with lululemon's Board over board seats, director appointments and a standstill. It is governance news about the company's board, so the content type is business."
+        }
+      ]
+    },
+    {
+      "id": "420346b2-9e72-46df-a60b-885e1f34c4b5",
+      "title": "Lululemon Criticises Chip Wilson , Sets Proxy Vote",
+      "url": "https://www.businessoffashion.com/news/retail/lululemon-criticises-chip-wilson-sets-proxy-vote/",
+      "source_name": "businessoffashion.com",
+      "published_at": "2026-05-18T18:45:00+00:00",
+      "published_date": "2026-05-18",
+      "brands": ["Lululemon"],
+      "categories": ["governance"],
+      "brand_details": [
+        {
+          "brand": "Lululemon",
+          "categories": {
+            "environmental": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "social": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "governance": { "applies": true, "sentiment": 0, "sentiment_label": "neutral" },
+            "digital_transformation": { "applies": false, "sentiment": null, "sentiment_label": null }
+          },
+          "evidence": [
+            {
+              "category": "governance",
+              "excerpt": "Lululemon Athletica Inc. rejected the overtures of founder Chip Wilson to install new board members, and the company set a shareholder vote for next month.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9999601283669208,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "Lululemon Athletica Inc. rejected the overtures of founder Chip Wilson to install new board members, and the company set a shareholder vote for next month. Please sign in to ensure you can read our agenda-setting intelligence, analysis and advice...."
+            }
+          ],
+          "confidence": 0.7,
+          "reasoning": "The article reports that Lululemon rejected founder Chip Wilson's overtures to install new board members and set a shareholder vote for next month, which is a board-composition and shareholder-activism matter. This is substantive governance news about the company itself."
+        }
+      ]
+    },
+    {
+      "id": "c2c6df9a-c30a-4790-9341-ad5dfb0b7b7f",
+      "title": "Baystreet . ca - Lululemon Strikes Back At Founder Chip Wilson",
+      "url": "http://baystreet.ca/stockstowatch/23316/Lululemon-Strikes-Back-At-Founder-Chip-Wilson",
+      "source_name": "baystreet.ca",
+      "published_at": "2026-05-18T18:45:00+00:00",
+      "published_date": "2026-05-18",
+      "brands": ["Lululemon"],
+      "categories": ["governance"],
+      "brand_details": [
+        {
+          "brand": "Lululemon",
+          "categories": {
+            "environmental": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "social": { "applies": false, "sentiment": null, "sentiment_label": null },
+            "governance": { "applies": true, "sentiment": 0, "sentiment_label": "neutral" },
+            "digital_transformation": { "applies": false, "sentiment": null, "sentiment_label": null }
+          },
+          "evidence": [
+            {
+              "category": "governance",
+              "excerpt": "Now, Lululemon’s board is fighting back, urging shareholders to approve O’Neill as the new CEO, as well as new board nominees at the upcoming annual meeting set for June 25.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9999644648670845,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "Now, Lululemon’s board is fighting back, urging shareholders to approve O’Neill as the new CEO, as well as new board nominees at the upcoming annual meeting set for June 25. Lululemon’s business has struggled over the past two years with declining sales, product misfires, and tariffs...."
+            },
+            {
+              "category": "governance",
+              "excerpt": "The Vancouver-based athletic wear maker is taking its battle with Wilson public, writing in a letter to shareholders that he has “outdated perspectives” and “troubling conflicts of interest.”",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9999456554171414,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "Lululemon Athletica (LULU) is striking back at founder Chip Wilson, who has been a vocal critic of the Canadian company in recent years. The Vancouver-based athletic wear maker is taking its battle with Wilson public, writing in a letter to shareholders that he has “outdated perspectives” and “troubling conflicts of interest.” The board of directors at Lululemon added that Wilson’s ideas to improve the company will derail its own turnaround plans...."
+            },
+            {
+              "category": "governance",
+              "excerpt": "Settlement talks between Wilson and Lululemon apparently fell apart last week.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9998953375229932,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...The board of directors at Lululemon added that Wilson’s ideas to improve the company will derail its own turnaround plans. The shareholder letter is Lululemon’s first public response to Wilson since he launched a proxy battle against the company late last year. Settlement talks between Wilson and Lululemon apparently fell apart last week. In recent months, Wilson has publicly criticized Lululemon’s board of directors, as well as new CEO Heidi O’Neill...."
+            }
+          ],
+          "confidence": 0.85,
+          "reasoning": "The article reports a proxy battle with founder Chip Wilson, the company's letter calling his views 'outdated' and his conflicts 'troubling', failed settlement talks, and the board's push to elect new directors and approve the CEO at the annual meeting. This is a governance contest over board control, so the content is business news with governance content."
         }
       ]
     },
@@ -6714,24 +6843,6 @@
           },
           "evidence": [
             {
-              "category": "governance",
-              "excerpt": "Nike has made no legally binding commitment to return tariff-related overcharges to the consumers who actually paid them,",
-              "relevance_score": 1.0,
-              "rerank_score": 0.999871709047097,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "...Now, customers are claiming that Nike raised prices of its products by around $2 to $10 to offset the $1 billion the company has claimed was spent in tariffs on imported goods. 'Nike has made no legally binding commitment to return tariff-related overcharges to the consumers who actually paid them,' the complaint obtained by Fox Business said."
-            },
-            {
-              "category": "governance",
-              "excerpt": "According to a court filing from the Equal Employment Opportunity Commission, the footwear and apparel giant refused to comply with a sprawling subpoena seeking information such as data on the racial and ethnic makeup of its workforce and a roster of employees chosen for mentoring and development programs.",
-              "relevance_score": 1.0,
-              "rerank_score": 0.24132229765424645,
-              "match_method": "exact",
-              "confidence": "unmatched",
-              "context_snippet": "...Around 2,000 companies filed suits to the US Court of International Trade following the court ruling, as they attempt to claw back money spent on imported goods during Trump's tariff war. The suit follows a claim in February that the athletic apparel company allegedly discriminated against white job applicants through diversity policies, a press release in February revealed. According to a court filing from the Equal Employment Opportunity Commission, the footwear and apparel giant refused to comply with a sprawling subpoena seeking information such as data on the racial and ethnic makeup of its workforce and a roster of employees chosen for mentoring and development programs."
-            },
-            {
               "category": "social",
               "excerpt": "The commission said it is investigating whether Nike intentionally discriminated against white employees and job applicants, including by disproportionately targeting them for layoffs",
               "relevance_score": 1.0,
@@ -6748,6 +6859,24 @@
               "match_method": "exact",
               "confidence": "high",
               "context_snippet": "The EEOC said that the company may have engaged in 'a pattern or practice of disparate treatment against white employees, applicants and training program participants in hiring, promotion, demotion or separation decisions, including selections for layoffs; internship programs; and mentoring, leadership development and other career development programs.'\n\nNike added that the company has had 'extensive, good-faith participation in an EEOC inquiry' into its personnel practices, programs and decisions and further said that they were cooperating with the investigation. 'We have shared thousands of pages of information and detailed written responses to the EEOC's inquiry and are in the process of providing additional information,' the company told the outlet at the time...."
+            },
+            {
+              "category": "governance",
+              "excerpt": "Nike has made no legally binding commitment to return tariff-related overcharges to the consumers who actually paid them,",
+              "relevance_score": 1.0,
+              "rerank_score": 0.999871709047097,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...Now, customers are claiming that Nike raised prices of its products by around $2 to $10 to offset the $1 billion the company has claimed was spent in tariffs on imported goods. 'Nike has made no legally binding commitment to return tariff-related overcharges to the consumers who actually paid them,' the complaint obtained by Fox Business said."
+            },
+            {
+              "category": "governance",
+              "excerpt": "According to a court filing from the Equal Employment Opportunity Commission, the footwear and apparel giant refused to comply with a sprawling subpoena seeking information such as data on the racial and ethnic makeup of its workforce and a roster of employees chosen for mentoring and development programs.",
+              "relevance_score": 1.0,
+              "rerank_score": 0.24132229765424645,
+              "match_method": "exact",
+              "confidence": "unmatched",
+              "context_snippet": "...Around 2,000 companies filed suits to the US Court of International Trade following the court ruling, as they attempt to claw back money spent on imported goods during Trump's tariff war. The suit follows a claim in February that the athletic apparel company allegedly discriminated against white job applicants through diversity policies, a press release in February revealed. According to a court filing from the Equal Employment Opportunity Commission, the footwear and apparel giant refused to comply with a sprawling subpoena seeking information such as data on the racial and ethnic makeup of its workforce and a roster of employees chosen for mentoring and development programs."
             }
           ],
           "confidence": 0.8,
@@ -6990,6 +7119,24 @@
           },
           "evidence": [
             {
+              "category": "governance",
+              "excerpt": "Nike \"bullied\" the Oregon legislature into calling a special session that granted the company a $2 billion tax holiday over 30 years.",
+              "relevance_score": 0.88439003357347,
+              "rerank_score": 0.9998923397177727,
+              "match_method": "combined",
+              "confidence": "high",
+              "context_snippet": "Oregon teachers also want the Swoosh to pay up. The Portland Association of Teachers says that after Oregonians voted for a wealth tax in 2012, Nike “bullied” the Oregon legislature into calling a spe..."
+            },
+            {
+              "category": "governance",
+              "excerpt": "In 2023, ABN AMRO Bank, the Netherlands’ third-largest bank, and CCLA Investment Management, Britain’s largest manager of charitable assets, led a dozen Nike stakeholders to voice “growing concerns” over “non-payment issues.”",
+              "relevance_score": 1.0,
+              "rerank_score": 0.9993118813347939,
+              "match_method": "exact",
+              "confidence": "high",
+              "context_snippet": "...Investors have piled on, too. In 2023, ABN AMRO Bank, the Netherlands’ third-largest bank, and CCLA Investment Management, Britain’s largest manager of charitable assets, led a dozen Nike stakeholders to voice “growing concerns” over “non-payment issues.” The following year, a group of 70 investors managing $4 trillion in assets filed a shareholders’ request urging the company to settle the unpaid wages...."
+            },
+            {
               "category": "social",
               "excerpt": "Nike refusing to bargain with us just makes us more determined, because we cannot keep living like this.",
               "relevance_score": 1.0,
@@ -7015,24 +7162,6 @@
               "match_method": "exact",
               "confidence": "high",
               "context_snippet": "Nike has made reparations before, most notably in 2025 when it helped broker $200,000 in back wages to more than 3,300 workers at Thailand’s Hong Seng Knitting who said they were coerced into unpaid leave during the 2020 pandemic. But this came only after five years of pressure and covered just one-third of the $600,000 the Worker Rights Consortium, a Washington-based watchdog, calculated workers were actually owed. At the same time, the contrast between the total cost of global remediation and Nike’s advertising budget is “really striking,” said Sahiba Gill, deputy legal director at GLJ...."
-            },
-            {
-              "category": "governance",
-              "excerpt": "Nike \"bullied\" the Oregon legislature into calling a special session that granted the company a $2 billion tax holiday over 30 years.",
-              "relevance_score": 0.88439003357347,
-              "rerank_score": 0.9998923397177727,
-              "match_method": "combined",
-              "confidence": "high",
-              "context_snippet": "Oregon teachers also want the Swoosh to pay up. The Portland Association of Teachers says that after Oregonians voted for a wealth tax in 2012, Nike “bullied” the Oregon legislature into calling a spe..."
-            },
-            {
-              "category": "governance",
-              "excerpt": "In 2023, ABN AMRO Bank, the Netherlands’ third-largest bank, and CCLA Investment Management, Britain’s largest manager of charitable assets, led a dozen Nike stakeholders to voice “growing concerns” over “non-payment issues.”",
-              "relevance_score": 1.0,
-              "rerank_score": 0.9993118813347939,
-              "match_method": "exact",
-              "confidence": "high",
-              "context_snippet": "...Investors have piled on, too. In 2023, ABN AMRO Bank, the Netherlands’ third-largest bank, and CCLA Investment Management, Britain’s largest manager of charitable assets, led a dozen Nike stakeholders to voice “growing concerns” over “non-payment issues.” The following year, a group of 70 investors managing $4 trillion in assets filed a shareholders’ request urging the company to settle the unpaid wages...."
             }
           ],
           "confidence": 0.8,
