@@ -4,7 +4,7 @@ title: Imaging Sinking Ocean Crust Beneath Southern Greece
 description: Processing distant-earthquake recordings to image the ocean crust sinking beneath the Peloponnesus
 img: assets/img/sl_subducted_crust.svg
 og_image: https://frederick-douglas-pearce.github.io/assets/img/hellenic_southern_line-og.png
-importance: 1
+importance: 2
 category: research
 ---
 
@@ -16,7 +16,7 @@ An earlier study of the same recordings, [Suckale et al. (2009)](https://doi.org
 
 This project reprocessed the data from the start. I rebuilt the processing that cleans up the recordings before they are turned into an image, fitting the filters to every station and every earthquake rather than to every station, and fixing a misalignment problem that was amplifying the noisiest stations. The new image shows the same main features as the earlier one, but places the sinking layer at about 8 km thick, matching the oceanic crust that enters the trench. A separate study nearby, using a different seismic method (receiver functions), found a 7 km layer at the same dip.
 
-This was the first project of my PhD at MIT and became part of Chapter 2 of my [thesis](https://dspace.mit.edu/handle/1721.1/97259), published in the _Journal of Geophysical Research_ as [Pearce et al. (2012)](https://doi.org/10.1029/2011JB009023). I took over the processing and imaging code from Jenny Suckale when she left the project, and did all of the reprocessing and imaging from that point. My advisor, Stéphane Rondenay, developed the preprocessing and imaging methods in his own PhD work, advised me throughout, and was instrumental in editing the paper. Leigh Royden was the project's principal investigator, and Royden's geodynamic modeling helped motivate it. Our colleagues at the National Observatory of Athens, Maria Sachpazi and Marinos Charalampakis, were key to collecting the data. The same paper imaged a second line of stations across northern Greece, which is written up separately.
+This was the first project of my PhD at MIT and became part of Chapter 2 of my [thesis](https://dspace.mit.edu/handle/1721.1/97259), published in the _Journal of Geophysical Research_ as [Pearce et al. (2012)](https://doi.org/10.1029/2011JB009023). I took over the processing and imaging code from Jenny Suckale when she left the project, and did all of the reprocessing and imaging from that point. My advisor, Stéphane Rondenay, developed the preprocessing and imaging methods in his own PhD work, advised me throughout, and was instrumental in editing the paper. Leigh Royden was the project's principal investigator, and Royden's geodynamic modeling helped motivate it. Our colleagues at the National Observatory of Athens, Maria Sachpazi and Marinos Charalampakis, were key to collecting the data. The same paper imaged a [second line of stations across northern Greece](/projects/hellenic_northern_line/).
 
 <div class="mt-5"></div>
 
@@ -24,7 +24,7 @@ This was the first project of my PhD at MIT and became part of Chapter 2 of my [
 
 <div class="row mt-3">
     <div class="col-md-10 mx-auto">
-        {% include figure.liquid loading="eager" path="assets/img/sl_map.jpg" class="img-fluid rounded z-depth-1" alt="A relief map of Greece and the surrounding seas, from 35 to about 41.5 degrees north and about 18.5 to 26 degrees east. White squares mark the southern line of seismic stations, running southwest to northeast from the west coast of the Peloponnesus to the Aegean coast, with a thick black line, SL, along it. White circles mark the northern line, NL, across northern Greece. A yellow line offshore to the southwest marks the trench, a red line marks the Cephalonia transform fault, and magenta arrows show GPS velocities relative to Eurasia." caption="The study area. White squares are the southern line's stations, and the thick black line SL is the profile they were imaged along; white circles are the northern line (NL), written up separately. The yellow line marks the trench where the Ionian sea floor starts its descent, and magenta arrows are GPS velocities relative to Eurasia. Thesis Figure 2.1a, with its longitude labels corrected (two read °N instead of °E in the original and in the published paper)." %}
+        {% include figure.liquid loading="eager" path="assets/img/sl_map.jpg" class="img-fluid rounded z-depth-1" alt="A relief map of Greece and the surrounding seas, from 35 to about 41.5 degrees north and about 18.5 to 26 degrees east. White squares mark the southern line of seismic stations, running southwest to northeast from the west coast of the Peloponnesus to the Aegean coast, with a thick black line, SL, along it. White circles mark the northern line, NL, across northern Greece. A yellow line offshore to the southwest marks the trench, a red line marks the Cephalonia transform fault, and magenta arrows show GPS velocities relative to Eurasia." caption="The study area. White squares are the southern line's stations, and the thick black line SL is the profile they were imaged along; white circles are the northern line (NL). The yellow line marks the trench where the Ionian sea floor starts its descent, and magenta arrows are GPS velocities relative to Eurasia. Thesis Figure 2.1a, with its longitude labels corrected (two read °N instead of °E in the original and in the published paper)." %}
     </div>
 </div>
 
