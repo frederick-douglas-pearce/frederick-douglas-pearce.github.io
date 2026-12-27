@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://frederick-douglas-pearce.github.io/esg-news/</id>
   <title>ESG Sportswear News</title>
-  <updated>2026-12-26T15:00:38.740754+00:00</updated>
+  <updated>2026-12-27T15:00:40.342223+00:00</updated>
   <author>
     <name>ESG News Classifier</name>
     <uri>https://frederick-douglas-pearce.github.io</uri>
@@ -28,8 +28,8 @@
     <link href="https://www.textileworld.com/textile-world/2025/09/purpose-driven-and-material-innovation-xpore-teams-up-with-patagonia-and-industry-leaders-at-from-material-science-to-mission-2025-circular-economy-forum/"/>
     <summary>Brands: Patagonia | Categories: Environmental, Social | Source: textileworld.com</summary>
     <category term="Patagonia" label="Patagonia"/>
-    <category term="social" label="Social"/>
     <category term="environmental" label="Environmental"/>
+    <category term="social" label="Social"/>
     <published>2025-09-23T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -159,9 +159,9 @@
     <link href="https://www.motherjones.com/sponsored/patagonias-playbook-for-environmental-activism/"/>
     <summary>Brands: Patagonia | Categories: Environmental, Governance, Social | Source: motherjones.com</summary>
     <category term="Patagonia" label="Patagonia"/>
+    <category term="environmental" label="Environmental"/>
     <category term="governance" label="Governance"/>
     <category term="social" label="Social"/>
-    <category term="environmental" label="Environmental"/>
     <published>2025-11-12T19:45:00+00:00</published>
   </entry>
   <entry>
@@ -251,9 +251,9 @@
     <link href="https://www.yahoo.com/news/articles/patagonia-paradox-successes-contradictions-founder-040001948.html"/>
     <summary>Brands: Patagonia | Categories: Environmental, Governance, Social | Source: yahoo.com</summary>
     <category term="Patagonia" label="Patagonia"/>
+    <category term="environmental" label="Environmental"/>
     <category term="governance" label="Governance"/>
     <category term="social" label="Social"/>
-    <category term="environmental" label="Environmental"/>
     <published>2025-12-02T04:30:00+00:00</published>
   </entry>
   <entry>
@@ -293,9 +293,9 @@
     <link href="https://www.deseret.com/business/2025/12/01/patagonia-biography-yvon-chouinard-david-gelles-succession-outdoor-gear/"/>
     <summary>Brands: Patagonia | Categories: Environmental, Governance, Social | Source: deseret.com</summary>
     <category term="Patagonia" label="Patagonia"/>
+    <category term="environmental" label="Environmental"/>
     <category term="governance" label="Governance"/>
     <category term="social" label="Social"/>
-    <category term="environmental" label="Environmental"/>
     <published>2025-12-02T23:15:00+00:00</published>
   </entry>
   <entry>
@@ -305,8 +305,8 @@
     <link href="https://www.theguardian.com/media/2025/dec/03/nike-superdry-and-lacoste-ads-banned-in-uk-over-misleading-green-claims"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: theguardian.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2025-12-03T01:00:00+00:00</published>
   </entry>
   <entry>
@@ -316,8 +316,8 @@
     <link href="https://www.hamhigh.co.uk/news/national/25668232.nike-superdry-lacoste-ads-banned-exaggerating-sustainability-claims/"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: hamhigh.co.uk</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2025-12-03T01:45:00+00:00</published>
   </entry>
   <entry>
@@ -327,8 +327,8 @@
     <link href="https://www.businessgreen.com/news/4522726/asa-raps-nike-superdry-lacoste-misleading-sustainability-claims"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: businessgreen.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2025-12-03T13:15:00+00:00</published>
   </entry>
   <entry>
@@ -348,8 +348,8 @@
     <link href="https://www.bbc.com/news/articles/ckgm79djr9yo"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: bbc.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2025-12-03T14:30:00+00:00</published>
   </entry>
   <entry>
@@ -389,8 +389,8 @@
     <link href="https://www.yahoo.com/news/articles/sustainable-not-quite-says-asa-205252522.html"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: yahoo.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2025-12-03T21:30:00+00:00</published>
   </entry>
   <entry>
@@ -644,21 +644,21 @@
     <published>2025-12-18T15:00:00+00:00</published>
   </entry>
   <entry>
-    <id>ce0f1797-c55c-4329-85cd-444a6f8a4d95</id>
-    <title>Activist Investor Elliott Builds Billion Dollar Stake In Lululemon</title>
-    <updated>2025-12-18T16:30:00+00:00</updated>
-    <link href="https://biztoc.com/x/3acc9efd3c2da877"/>
-    <summary>Brands: Lululemon | Categories: Governance | Source: biztoc.com</summary>
-    <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
-    <published>2025-12-18T16:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>242da8e3-5db8-40ff-86e5-fe68bb9c861c</id>
     <title>Lululemon shares up after reports of Elliott Management buying stake – Winnipeg Free Press</title>
     <updated>2025-12-18T16:30:00+00:00</updated>
     <link href="https://www.winnipegfreepress.com/business/2025/12/18/lululemon-shares-up-after-reports-of-elliott-management-buying-stake"/>
     <summary>Brands: Lululemon | Categories: Governance | Source: winnipegfreepress.com</summary>
+    <category term="Lululemon" label="Lululemon"/>
+    <category term="governance" label="Governance"/>
+    <published>2025-12-18T16:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>ce0f1797-c55c-4329-85cd-444a6f8a4d95</id>
+    <title>Activist Investor Elliott Builds Billion Dollar Stake In Lululemon</title>
+    <updated>2025-12-18T16:30:00+00:00</updated>
+    <link href="https://biztoc.com/x/3acc9efd3c2da877"/>
+    <summary>Brands: Lululemon | Categories: Governance | Source: biztoc.com</summary>
     <category term="Lululemon" label="Lululemon"/>
     <category term="governance" label="Governance"/>
     <published>2025-12-18T16:30:00+00:00</published>
@@ -926,21 +926,21 @@
     <published>2025-12-30T15:15:00+00:00</published>
   </entry>
   <entry>
-    <id>c0799949-f673-40ef-a010-403667bc8e34</id>
-    <title>Chip Wilson : Lululemon tells employees it business as usual</title>
-    <updated>2025-12-30T16:00:00+00:00</updated>
-    <link href="https://www.bnnbloomberg.ca/business/2025/12/30/lululemon-tells-employees-its-business-as-usual-as-founder-challenges-board/"/>
-    <summary>Brands: Lululemon | Categories: Governance | Source: bnnbloomberg.ca</summary>
-    <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
-    <published>2025-12-30T16:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>ce7afdf9-0361-4904-a2e6-69b36337a3c2</id>
     <title>Lululemon Sends an Email to its Employees</title>
     <updated>2025-12-30T16:00:00+00:00</updated>
     <link href="https://www.marketscreener.com/news/lululemon-sends-an-email-to-its-employees-ce7e59d8d88af124"/>
     <summary>Brands: Lululemon | Categories: Governance | Source: marketscreener.com</summary>
+    <category term="Lululemon" label="Lululemon"/>
+    <category term="governance" label="Governance"/>
+    <published>2025-12-30T16:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>c0799949-f673-40ef-a010-403667bc8e34</id>
+    <title>Chip Wilson : Lululemon tells employees it business as usual</title>
+    <updated>2025-12-30T16:00:00+00:00</updated>
+    <link href="https://www.bnnbloomberg.ca/business/2025/12/30/lululemon-tells-employees-its-business-as-usual-as-founder-challenges-board/"/>
+    <summary>Brands: Lululemon | Categories: Governance | Source: bnnbloomberg.ca</summary>
     <category term="Lululemon" label="Lululemon"/>
     <category term="governance" label="Governance"/>
     <published>2025-12-30T16:00:00+00:00</published>
@@ -1093,8 +1093,8 @@
     <updated>2026-01-08T17:58:42+00:00</updated>
     <link href="https://www.channelnewsasia.com/business/china-germany-france-puma-trainer-sport-5846736"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: Channel Newsasia</summary>
-    <category term="Puma" label="Puma"/>
     <category term="Anta" label="Anta"/>
+    <category term="Puma" label="Puma"/>
     <category term="governance" label="Governance"/>
     <published>2026-01-08T17:58:42+00:00</published>
   </entry>
@@ -1104,8 +1104,8 @@
     <updated>2026-01-08T23:54:00+00:00</updated>
     <link href="https://www.straitstimes.com/business/companies-markets/chinas-anta-sports-offers-to-buy-pinault-familys-29-puma-stake-sources-say"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: Straitstimes</summary>
-    <category term="Puma" label="Puma"/>
     <category term="Anta" label="Anta"/>
+    <category term="Puma" label="Puma"/>
     <category term="governance" label="Governance"/>
     <published>2026-01-08T23:54:00+00:00</published>
   </entry>
@@ -1135,8 +1135,8 @@
     <updated>2026-01-09T16:11:00+00:00</updated>
     <link href="https://www.manilatimes.net/2026/01/10/business/foreign-business/chinas-anta-sports-has-offered-to-buy-pinault-familys-29-puma-stake/2256235"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: The Manila Times</summary>
-    <category term="Puma" label="Puma"/>
     <category term="Anta" label="Anta"/>
+    <category term="Puma" label="Puma"/>
     <category term="governance" label="Governance"/>
     <published>2026-01-09T16:11:00+00:00</published>
   </entry>
@@ -1458,8 +1458,8 @@
     <updated>2026-01-27T20:15:00+00:00</updated>
     <link href="https://www.webwire.com/ViewPressRel.asp?aId=349704"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: webwire.com</summary>
-    <category term="Puma" label="Puma"/>
     <category term="Anta" label="Anta"/>
+    <category term="Puma" label="Puma"/>
     <category term="governance" label="Governance"/>
     <published>2026-01-27T20:15:00+00:00</published>
   </entry>
@@ -1521,10 +1521,10 @@
     <updated>2026-01-28T18:20:41+00:00</updated>
     <link href="https://www.tekedia.com/antas-29-puma-stake-sparks-market-rally-as-first-abu-dhabi-bank-records-22-profit/"/>
     <summary>Brands: Anta, Puma | Categories: Governance, Social | Source: Tekedia</summary>
-    <category term="Puma" label="Puma"/>
     <category term="Anta" label="Anta"/>
-    <category term="social" label="Social"/>
+    <category term="Puma" label="Puma"/>
     <category term="governance" label="Governance"/>
+    <category term="social" label="Social"/>
     <published>2026-01-28T18:20:41+00:00</published>
   </entry>
   <entry>
@@ -1614,8 +1614,8 @@
     <updated>2026-02-03T23:00:00+00:00</updated>
     <link href="https://www.malaymail.com/news/money/2026/02/04/pinaults-puma-exit-how-an-anti-embarrassment-clause-sealed-the-anta-deal/207887"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: Malay Mail</summary>
-    <category term="Puma" label="Puma"/>
     <category term="Anta" label="Anta"/>
+    <category term="Puma" label="Puma"/>
     <category term="governance" label="Governance"/>
     <published>2026-02-03T23:00:00+00:00</published>
   </entry>
@@ -1706,22 +1706,22 @@
     <published>2026-02-05T00:30:00+00:00</published>
   </entry>
   <entry>
-    <id>c18fcf2a-771a-47f2-bb91-069ed13a16b9</id>
-    <title>Nike under fed scrutiny for DEI initiatives that allegedly discriminated against white workers</title>
+    <id>22895fa0-f6cb-4bb3-9d67-a4073656e023</id>
+    <title>Nike being investigated over claims it discriminated against white workers</title>
     <updated>2026-02-05T01:15:00+00:00</updated>
-    <link href="https://nypost.com/2026/02/04/business/nike-under-fed-scrutiny-for-dei-initiatives-that-allegedly-discriminated-against-white-workers/"/>
-    <summary>Brands: Nike | Categories: Governance, Social | Source: nypost.com</summary>
+    <link href="https://www.ky3.com/2026/02/04/nike-being-investigated-over-claims-it-discriminated-against-white-workers/"/>
+    <summary>Brands: Nike | Categories: Governance, Social | Source: ky3.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="governance" label="Governance"/>
     <category term="social" label="Social"/>
     <published>2026-02-05T01:15:00+00:00</published>
   </entry>
   <entry>
-    <id>22895fa0-f6cb-4bb3-9d67-a4073656e023</id>
-    <title>Nike being investigated over claims it discriminated against white workers</title>
+    <id>c18fcf2a-771a-47f2-bb91-069ed13a16b9</id>
+    <title>Nike under fed scrutiny for DEI initiatives that allegedly discriminated against white workers</title>
     <updated>2026-02-05T01:15:00+00:00</updated>
-    <link href="https://www.ky3.com/2026/02/04/nike-being-investigated-over-claims-it-discriminated-against-white-workers/"/>
-    <summary>Brands: Nike | Categories: Governance, Social | Source: ky3.com</summary>
+    <link href="https://nypost.com/2026/02/04/business/nike-under-fed-scrutiny-for-dei-initiatives-that-allegedly-discriminated-against-white-workers/"/>
+    <summary>Brands: Nike | Categories: Governance, Social | Source: nypost.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="governance" label="Governance"/>
     <category term="social" label="Social"/>
@@ -1804,22 +1804,22 @@
     <published>2026-02-05T04:15:00+00:00</published>
   </entry>
   <entry>
-    <id>15eb7784-e6d1-481d-9eac-72592f9e8a14</id>
-    <title>Nike diversity initiatives under EEOC scrutiny for alleged discrimination against White workers</title>
+    <id>44390923-e36f-4431-a06a-1ffafe3395cf</id>
+    <title>Nike faces federal probe over allegations of  DEI - related  discrimination against white workers</title>
     <updated>2026-02-05T04:30:00+00:00</updated>
-    <link href="https://www.fox7austin.com/news/nikes-diversity-initiatives-under-eeoc-scrutiny-alleged-discrimination-against-white-workers"/>
-    <summary>Brands: Nike | Categories: Governance, Social | Source: fox7austin.com</summary>
+    <link href="https://www.sgvtribune.com/2026/02/04/nike-discrimination-complaint/"/>
+    <summary>Brands: Nike | Categories: Governance, Social | Source: sgvtribune.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="governance" label="Governance"/>
     <category term="social" label="Social"/>
     <published>2026-02-05T04:30:00+00:00</published>
   </entry>
   <entry>
-    <id>44390923-e36f-4431-a06a-1ffafe3395cf</id>
-    <title>Nike faces federal probe over allegations of  DEI - related  discrimination against white workers</title>
+    <id>15eb7784-e6d1-481d-9eac-72592f9e8a14</id>
+    <title>Nike diversity initiatives under EEOC scrutiny for alleged discrimination against White workers</title>
     <updated>2026-02-05T04:30:00+00:00</updated>
-    <link href="https://www.sgvtribune.com/2026/02/04/nike-discrimination-complaint/"/>
-    <summary>Brands: Nike | Categories: Governance, Social | Source: sgvtribune.com</summary>
+    <link href="https://www.fox7austin.com/news/nikes-diversity-initiatives-under-eeoc-scrutiny-alleged-discrimination-against-white-workers"/>
+    <summary>Brands: Nike | Categories: Governance, Social | Source: fox7austin.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="governance" label="Governance"/>
     <category term="social" label="Social"/>
@@ -2007,6 +2007,16 @@
     <published>2026-02-10T00:30:00+00:00</published>
   </entry>
   <entry>
+    <id>8c0968d2-d680-475b-bb36-f93f48363a7a</id>
+    <title>Eddie Bauer stores are closing nationwide . Find out when outlet at Destiny united states may shut doors</title>
+    <updated>2026-02-10T01:45:00+00:00</updated>
+    <link href="https://www.syracuse.com/business/2026/02/eddie-bauer-stores-are-closing-nationwide-find-out-when-outlet-at-destiny-usa-may-shut-doors.html"/>
+    <summary>Brands: Eddie Bauer | Categories: Social | Source: syracuse.com</summary>
+    <category term="Eddie Bauer" label="Eddie Bauer"/>
+    <category term="social" label="Social"/>
+    <published>2026-02-10T01:45:00+00:00</published>
+  </entry>
+  <entry>
     <id>9a84ea8b-fad4-4653-9959-19d4c117ba7a</id>
     <title>Nike - Owned Converse May Be About to Make Deep Cuts . Will It Affect Nike Stock ? </title>
     <updated>2026-02-10T01:45:00+00:00</updated>
@@ -2014,16 +2024,6 @@
     <summary>Brands: Converse, Nike | Categories: Social | Source: fool.com</summary>
     <category term="Converse" label="Converse"/>
     <category term="Nike" label="Nike"/>
-    <category term="social" label="Social"/>
-    <published>2026-02-10T01:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>8c0968d2-d680-475b-bb36-f93f48363a7a</id>
-    <title>Eddie Bauer stores are closing nationwide . Find out when outlet at Destiny united states may shut doors</title>
-    <updated>2026-02-10T01:45:00+00:00</updated>
-    <link href="https://www.syracuse.com/business/2026/02/eddie-bauer-stores-are-closing-nationwide-find-out-when-outlet-at-destiny-usa-may-shut-doors.html"/>
-    <summary>Brands: Eddie Bauer | Categories: Social | Source: syracuse.com</summary>
-    <category term="Eddie Bauer" label="Eddie Bauer"/>
     <category term="social" label="Social"/>
     <published>2026-02-10T01:45:00+00:00</published>
   </entry>
@@ -2252,8 +2252,8 @@
     <updated>2026-02-26T16:01:00+00:00</updated>
     <link href="https://www.manilatimes.net/2026/02/27/business/foreign-business/puma-to-remain-loss-making-this-year-cancels-dividend-in-turnaround-drive/2286150"/>
     <summary>Brands: Anta, Puma | Categories: Governance | Source: The Manila Times</summary>
-    <category term="Puma" label="Puma"/>
     <category term="Anta" label="Anta"/>
+    <category term="Puma" label="Puma"/>
     <category term="governance" label="Governance"/>
     <published>2026-02-26T16:01:00+00:00</published>
   </entry>
@@ -2575,6 +2575,16 @@
     <published>2026-04-01T14:30:00+00:00</published>
   </entry>
   <entry>
+    <id>dd56c235-fe91-4592-8473-6444d411aae2</id>
+    <title>Nike sued after customer personal information was exposed</title>
+    <updated>2026-04-01T16:15:00+00:00</updated>
+    <link href="https://kyma.com/dsw-living/consumer/2026/04/01/nike-sued-after-customers-personal-information-was-exposed/"/>
+    <summary>Brands: Nike | Categories: Digital Transformation | Source: kyma.com</summary>
+    <category term="Nike" label="Nike"/>
+    <category term="digital_transformation" label="Digital Transformation"/>
+    <published>2026-04-01T16:15:00+00:00</published>
+  </entry>
+  <entry>
     <id>20cde66f-bdbb-4e5e-8edf-f72bb7635681</id>
     <title>Nike Resets Digital Strategy with Strong Push on AI and Technology Transformation</title>
     <updated>2026-04-01T16:15:00+00:00</updated>
@@ -2583,16 +2593,6 @@
     <category term="Nike" label="Nike"/>
     <category term="digital_transformation" label="Digital Transformation"/>
     <category term="social" label="Social"/>
-    <published>2026-04-01T16:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>dd56c235-fe91-4592-8473-6444d411aae2</id>
-    <title>Nike sued after customer personal information was exposed</title>
-    <updated>2026-04-01T16:15:00+00:00</updated>
-    <link href="https://kyma.com/dsw-living/consumer/2026/04/01/nike-sued-after-customers-personal-information-was-exposed/"/>
-    <summary>Brands: Nike | Categories: Digital Transformation | Source: kyma.com</summary>
-    <category term="Nike" label="Nike"/>
-    <category term="digital_transformation" label="Digital Transformation"/>
     <published>2026-04-01T16:15:00+00:00</published>
   </entry>
   <entry>
@@ -2632,8 +2632,8 @@
     <link href="https://www.kagstv.com/article/news/local/texas/texas-ag-ken-paxton-investigating-lululemon-over-potentially-harmful-chemicals-in-its-products/287-7c257954-b83f-46e6-9c1f-d35df8541f16"/>
     <summary>Brands: Lululemon | Categories: Environmental, Governance | Source: kagstv.com</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-04-13T20:00:00+00:00</published>
   </entry>
   <entry>
@@ -2654,8 +2654,8 @@
     <link href="https://wchstv.com/news/nation-world/texas-attorney-general-launches-investigation-into-lululemon-over-chemical-concerns"/>
     <summary>Brands: Lululemon | Categories: Environmental, Governance | Source: wchstv.com</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-04-13T21:15:00+00:00</published>
   </entry>
   <entry>
@@ -2665,9 +2665,9 @@
     <link href="https://www.breitbart.com/politics/2026/04/13/texas-launches-investigation-into-lululemon-over-potential-presence-of-forever-chemicals-in-apparel/"/>
     <summary>Brands: Lululemon | Categories: Environmental, Governance, Social | Source: breitbart.com</summary>
     <category term="Lululemon" label="Lululemon"/>
+    <category term="environmental" label="Environmental"/>
     <category term="governance" label="Governance"/>
     <category term="social" label="Social"/>
-    <category term="environmental" label="Environmental"/>
     <published>2026-04-13T21:30:00+00:00</published>
   </entry>
   <entry>
@@ -2677,8 +2677,8 @@
     <link href="https://us.headtopics.com/news/texas-attorney-general-launches-probe-into-lululemon-s-82179042"/>
     <summary>Brands: Lululemon | Categories: Environmental, Governance</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-04-13T22:06:53+00:00</published>
   </entry>
   <entry>
@@ -2759,8 +2759,8 @@
     <link href="http://africa.chinadaily.com.cn/a/202604/16/WS69e038e3a310d6866eb43b53.html"/>
     <summary>Brands: Lululemon | Categories: Environmental, Governance | Source: africa.chinadaily.com.cn</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-04-16T02:45:00+00:00</published>
   </entry>
   <entry>
@@ -2917,21 +2917,21 @@
     <published>2026-04-23T12:30:00+00:00</published>
   </entry>
   <entry>
-    <id>3963cc34-23b9-44e8-bc03-b5b1ba2dffd1</id>
-    <title>Lulu stock : Lululemon shares sink after CEO from Nike unimpressed</title>
-    <updated>2026-04-23T15:15:00+00:00</updated>
-    <link href="https://www.bnnbloomberg.ca/business/2026/04/23/lululemon-sinks-after-new-ceo-hire-from-nike-fails-to-impress-investors/"/>
-    <summary>Brands: Lululemon | Categories: Governance | Source: bnnbloomberg.ca</summary>
-    <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
-    <published>2026-04-23T15:15:00+00:00</published>
-  </entry>
-  <entry>
     <id>7cd32ebc-6322-4f38-a530-1a39e031d807</id>
     <title>Lululemon Athletica New CEO Pick Triggers Transition Jitters , Stock Slides - Lululemon Athletica ( NASDAQ : </title>
     <updated>2026-04-23T15:15:00+00:00</updated>
     <link href="https://www.benzinga.com/trading-ideas/movers/26/04/52003063/lululemon-athletica-new-ceo-pick-triggers-transition-jitters-stock-slides"/>
     <summary>Brands: Lululemon | Categories: Governance | Source: benzinga.com</summary>
+    <category term="Lululemon" label="Lululemon"/>
+    <category term="governance" label="Governance"/>
+    <published>2026-04-23T15:15:00+00:00</published>
+  </entry>
+  <entry>
+    <id>3963cc34-23b9-44e8-bc03-b5b1ba2dffd1</id>
+    <title>Lulu stock : Lululemon shares sink after CEO from Nike unimpressed</title>
+    <updated>2026-04-23T15:15:00+00:00</updated>
+    <link href="https://www.bnnbloomberg.ca/business/2026/04/23/lululemon-sinks-after-new-ceo-hire-from-nike-fails-to-impress-investors/"/>
+    <summary>Brands: Lululemon | Categories: Governance | Source: bnnbloomberg.ca</summary>
     <category term="Lululemon" label="Lululemon"/>
     <category term="governance" label="Governance"/>
     <published>2026-04-23T15:15:00+00:00</published>
@@ -3157,21 +3157,21 @@
     <published>2026-04-24T20:33:56+00:00</published>
   </entry>
   <entry>
-    <id>77da484d-fe1e-4bac-9b9a-90d7ed5dc654</id>
-    <title>Nike to cut 1 , 400 jobs - ABC Columbia</title>
-    <updated>2026-04-25T00:15:00+00:00</updated>
-    <link href="https://www.abccolumbia.com/2026/04/24/nike-to-cut-1400-jobs/"/>
-    <summary>Brands: Nike | Categories: Social | Source: abccolumbia.com</summary>
-    <category term="Nike" label="Nike"/>
-    <category term="social" label="Social"/>
-    <published>2026-04-25T00:15:00+00:00</published>
-  </entry>
-  <entry>
     <id>2f9e828a-c05d-4009-818b-cfba92b02122</id>
     <title>Nike to lay off 1 , 400 workers worldwide , including from Beaverton headquarters</title>
     <updated>2026-04-25T00:15:00+00:00</updated>
     <link href="https://www.kptv.com/2026/04/24/nike-lay-off-1400-workers-worldwide-including-beaverton-headquarters/"/>
     <summary>Brands: Nike | Categories: Social | Source: kptv.com</summary>
+    <category term="Nike" label="Nike"/>
+    <category term="social" label="Social"/>
+    <published>2026-04-25T00:15:00+00:00</published>
+  </entry>
+  <entry>
+    <id>77da484d-fe1e-4bac-9b9a-90d7ed5dc654</id>
+    <title>Nike to cut 1 , 400 jobs - ABC Columbia</title>
+    <updated>2026-04-25T00:15:00+00:00</updated>
+    <link href="https://www.abccolumbia.com/2026/04/24/nike-to-cut-1400-jobs/"/>
+    <summary>Brands: Nike | Categories: Social | Source: abccolumbia.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="social" label="Social"/>
     <published>2026-04-25T00:15:00+00:00</published>
@@ -3610,16 +3610,6 @@
     <published>2026-06-04T21:30:00+00:00</published>
   </entry>
   <entry>
-    <id>05e8ef12-39b5-47db-a590-95249f1debe0</id>
-    <title>Lululemon Flubbed the Quarter , and the Founder Wont Say a Bad Word</title>
-    <updated>2026-06-05T11:15:00+00:00</updated>
-    <link href="https://www.fool.com/investing/2026/06/05/lululemon-flubbed-the-quarter-and-the-founder-wont-say-a-bad-word/?source=iedfolrf0000001"/>
-    <summary>Brands: Lululemon | Categories: Governance | Source: fool.com</summary>
-    <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
-    <published>2026-06-05T11:15:00+00:00</published>
-  </entry>
-  <entry>
     <id>8ff7fb41-3e7f-45eb-9b70-4cc68a66ba6c</id>
     <title>Ad of the Day : Nike upstages Adidas World Cup</title>
     <updated>2026-06-05T11:15:00+00:00</updated>
@@ -3627,6 +3617,16 @@
     <summary>Brands: Nike | Categories: Social | Source: thedrum.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="social" label="Social"/>
+    <published>2026-06-05T11:15:00+00:00</published>
+  </entry>
+  <entry>
+    <id>05e8ef12-39b5-47db-a590-95249f1debe0</id>
+    <title>Lululemon Flubbed the Quarter , and the Founder Wont Say a Bad Word</title>
+    <updated>2026-06-05T11:15:00+00:00</updated>
+    <link href="https://www.fool.com/investing/2026/06/05/lululemon-flubbed-the-quarter-and-the-founder-wont-say-a-bad-word/?source=iedfolrf0000001"/>
+    <summary>Brands: Lululemon | Categories: Governance | Source: fool.com</summary>
+    <category term="Lululemon" label="Lululemon"/>
+    <category term="governance" label="Governance"/>
     <published>2026-06-05T11:15:00+00:00</published>
   </entry>
   <entry>
@@ -3686,8 +3686,8 @@
     <link href="https://www.cityam.com/adidas-calvin-klein-and-uniqlo-ads-banned-over-greenwashing/"/>
     <summary>Brands: Adidas | Categories: Environmental, Governance | Source: City A.m.</summary>
     <category term="Adidas" label="Adidas"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-06-23T23:01:00+00:00</published>
   </entry>
   <entry>
@@ -3899,8 +3899,8 @@
     <link href="https://economictimes.indiatimes.com/news/new-updates/patagonia-founder-yvon-chouinard-slept-on-dirt-floors-lived-on-1-a-day-ate-dented-cat-food-and-then-gave-away-his-3-billion-company-/articleshow/132638708.cms"/>
     <summary>Brands: Patagonia | Categories: Environmental, Governance | Source: economictimes.indiatimes.com</summary>
     <category term="Patagonia" label="Patagonia"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-07-26T09:30:00+00:00</published>
   </entry>
   <entry>
@@ -4145,8 +4145,8 @@
     <link href="https://www.933thedrive.com/2026/09/08/nike-shareholders-reject-climate-proposal-backed-by-norway-wealth-fund/"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: 933thedrive.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-09-08T20:30:00+00:00</published>
   </entry>
   <entry>
@@ -4156,8 +4156,8 @@
     <link href="https://www.thestar.com.my/business/business-news/2026/09/10/shareholders-reject-nike-proposal-backed-by-norway-wealth-fund"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: The Star</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-09-09T16:00:00+00:00</published>
   </entry>
   <entry>
@@ -4167,8 +4167,8 @@
     <link href="https://newsable.asianetnews.com/world/nike-shareholders-reject-climate-transparency-proposal-as-company-faces-sales-slump-and-regulatory-scrutiny-articleshow-4g4cpnm"/>
     <summary>Brands: Nike | Categories: Environmental, Governance | Source: Asianet Newsable</summary>
     <category term="Nike" label="Nike"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-09-13T07:24:58+00:00</published>
   </entry>
   <entry>
@@ -4282,16 +4282,6 @@
     <published>2026-09-20T21:00:00+00:00</published>
   </entry>
   <entry>
-    <id>6b7b0790-69fc-4c27-98ed-cdabcc6dfd14</id>
-    <title>Converse pulls sneaker ad that critics said had racist imagery</title>
-    <updated>2026-09-20T21:30:00+00:00</updated>
-    <link href="https://www.wlky.com/article/converse-pulls-sneaker-ad-criticized-racist-imagery/73812205"/>
-    <summary>Brands: Converse | Categories: Social | Source: wlky.com</summary>
-    <category term="Converse" label="Converse"/>
-    <category term="social" label="Social"/>
-    <published>2026-09-20T21:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>87741027-02fd-443a-ac8f-2b42a3d47fa1</id>
     <title>Converse apologizes , pulls sneaker ad critics said has racist imagery</title>
     <updated>2026-09-20T21:30:00+00:00</updated>
@@ -4299,6 +4289,16 @@
     <summary>Brands: Converse | Categories: Governance, Social | Source: courant.com</summary>
     <category term="Converse" label="Converse"/>
     <category term="governance" label="Governance"/>
+    <category term="social" label="Social"/>
+    <published>2026-09-20T21:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>6b7b0790-69fc-4c27-98ed-cdabcc6dfd14</id>
+    <title>Converse pulls sneaker ad that critics said had racist imagery</title>
+    <updated>2026-09-20T21:30:00+00:00</updated>
+    <link href="https://www.wlky.com/article/converse-pulls-sneaker-ad-criticized-racist-imagery/73812205"/>
+    <summary>Brands: Converse | Categories: Social | Source: wlky.com</summary>
+    <category term="Converse" label="Converse"/>
     <category term="social" label="Social"/>
     <published>2026-09-20T21:30:00+00:00</published>
   </entry>
@@ -4465,22 +4465,22 @@
     <published>2026-10-01T22:00:00+00:00</published>
   </entry>
   <entry>
-    <id>ae778964-cb47-452b-a0c1-a1958ac79042</id>
-    <title>Asian Toronto Run Club brings culture and connection to every run - Canadian Running Magazine</title>
-    <updated>2026-10-01T22:15:00+00:00</updated>
-    <link href="https://runningmagazine.ca/ua-diversity-series/asian-toronto-run-club-brings-culture-and-connection-to-every-run/"/>
-    <summary>Brands: Under Armour | Categories: Social | Source: runningmagazine.ca</summary>
-    <category term="Under Armour" label="Under Armour"/>
-    <category term="social" label="Social"/>
-    <published>2026-10-01T22:15:00+00:00</published>
-  </entry>
-  <entry>
     <id>c25f0c14-0a99-4fcf-9004-03febf01fcb6</id>
     <title>Nike CEO Warns of New Layoffs in 2027 Amid Changing Operating Model</title>
     <updated>2026-10-01T22:15:00+00:00</updated>
     <link href="https://wwd.com/footwear-news/shoe-industry-news/nike-layoffs-2027-ceo-elliott-hill-pace-job-cuts-1239303020/"/>
     <summary>Brands: Nike | Categories: Social | Source: wwd.com</summary>
     <category term="Nike" label="Nike"/>
+    <category term="social" label="Social"/>
+    <published>2026-10-01T22:15:00+00:00</published>
+  </entry>
+  <entry>
+    <id>ae778964-cb47-452b-a0c1-a1958ac79042</id>
+    <title>Asian Toronto Run Club brings culture and connection to every run - Canadian Running Magazine</title>
+    <updated>2026-10-01T22:15:00+00:00</updated>
+    <link href="https://runningmagazine.ca/ua-diversity-series/asian-toronto-run-club-brings-culture-and-connection-to-every-run/"/>
+    <summary>Brands: Under Armour | Categories: Social | Source: runningmagazine.ca</summary>
+    <category term="Under Armour" label="Under Armour"/>
     <category term="social" label="Social"/>
     <published>2026-10-01T22:15:00+00:00</published>
   </entry>
@@ -4655,21 +4655,21 @@
     <published>2026-10-02T09:30:00+00:00</published>
   </entry>
   <entry>
-    <id>864bdbda-ccf7-4b47-81f1-91bdd2e4f6e3</id>
-    <title>Nike stock falls 10% after revenue falls and layoff plans underway</title>
-    <updated>2026-10-02T10:30:00+00:00</updated>
-    <link href="https://www.cnbc.com/2026/10/02/nike-nke-stock-q1-earnings-layoffs.html"/>
-    <summary>Brands: Nike | Categories: Social | Source: cnbc.com</summary>
-    <category term="Nike" label="Nike"/>
-    <category term="social" label="Social"/>
-    <published>2026-10-02T10:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>479d87d5-4e06-4a49-b3db-f77c059aaf09</id>
     <title>Nike plans more job cuts to boost sputtering turnaround</title>
     <updated>2026-10-02T10:30:00+00:00</updated>
     <link href="https://www.rte.ie/news/business/2026/1002/1593751-nike-plans-more-job-cuts-to-boost-sputtering-turnaround/"/>
     <summary>Brands: Nike | Categories: Social | Source: rte.ie</summary>
+    <category term="Nike" label="Nike"/>
+    <category term="social" label="Social"/>
+    <published>2026-10-02T10:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>864bdbda-ccf7-4b47-81f1-91bdd2e4f6e3</id>
+    <title>Nike stock falls 10% after revenue falls and layoff plans underway</title>
+    <updated>2026-10-02T10:30:00+00:00</updated>
+    <link href="https://www.cnbc.com/2026/10/02/nike-nke-stock-q1-earnings-layoffs.html"/>
+    <summary>Brands: Nike | Categories: Social | Source: cnbc.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="social" label="Social"/>
     <published>2026-10-02T10:30:00+00:00</published>
@@ -4725,16 +4725,6 @@
     <published>2026-10-02T12:00:00+00:00</published>
   </entry>
   <entry>
-    <id>d7ed68d4-9520-4296-89e5-b0fa65fe2011</id>
-    <title>Nike restructuring plan: World's largest footwear major announces job cuts, targets $2.5 billion savings</title>
-    <updated>2026-10-02T12:15:00+00:00</updated>
-    <link href="https://www.businesstoday.in/latest/corporate/story/nike-restructuring-plan-worlds-largest-footwear-major-announces-job-cuts-targets-2-5-billion-savings-559237-2026-10-02"/>
-    <summary>Brands: Nike | Categories: Social | Source: businesstoday.in</summary>
-    <category term="Nike" label="Nike"/>
-    <category term="social" label="Social"/>
-    <published>2026-10-02T12:15:00+00:00</published>
-  </entry>
-  <entry>
     <id>eb02a63d-175c-4839-aa71-84d0914435d6</id>
     <title>Nike: Shares fall, S&amp;P 100 ejection and Mbappe out</title>
     <updated>2026-10-02T12:15:00+00:00</updated>
@@ -4750,6 +4740,16 @@
     <updated>2026-10-02T12:15:00+00:00</updated>
     <link href="https://news.az/news/nike-faces-further-sales-decline-plans-job-cuts"/>
     <summary>Brands: Nike | Categories: Social | Source: news.az</summary>
+    <category term="Nike" label="Nike"/>
+    <category term="social" label="Social"/>
+    <published>2026-10-02T12:15:00+00:00</published>
+  </entry>
+  <entry>
+    <id>d7ed68d4-9520-4296-89e5-b0fa65fe2011</id>
+    <title>Nike restructuring plan: World's largest footwear major announces job cuts, targets $2.5 billion savings</title>
+    <updated>2026-10-02T12:15:00+00:00</updated>
+    <link href="https://www.businesstoday.in/latest/corporate/story/nike-restructuring-plan-worlds-largest-footwear-major-announces-job-cuts-targets-2-5-billion-savings-559237-2026-10-02"/>
+    <summary>Brands: Nike | Categories: Social | Source: businesstoday.in</summary>
     <category term="Nike" label="Nike"/>
     <category term="social" label="Social"/>
     <published>2026-10-02T12:15:00+00:00</published>
@@ -4785,20 +4785,20 @@
     <published>2026-10-02T12:34:51+00:00</published>
   </entry>
   <entry>
-    <id>96c0a120-9ae3-4454-9c71-c77dc45ec699</id>
-    <title>Stocks making the biggest moves premarket: Nike, ON Semiconductor, Synaptics, Vylor &amp; more</title>
+    <id>c462a0b0-af06-4b18-ba24-d5b3f03322fc</id>
+    <title>Nike falls to 13-year low. Analysts say the selling isn't over yet</title>
     <updated>2026-10-02T12:45:00+00:00</updated>
-    <link href="https://www.cnbc.com/2026/10/02/stocks-making-the-biggest-moves-premarket-nike-on-semiconductor-synaptics-vylor-more.html"/>
+    <link href="https://www.cnbc.com/2026/10/02/nike-falls-to-13-year-low-analysts-say-the-selling-isnt-over-yet.html"/>
     <summary>Brands: Nike | Categories: Social | Source: cnbc.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="social" label="Social"/>
     <published>2026-10-02T12:45:00+00:00</published>
   </entry>
   <entry>
-    <id>c462a0b0-af06-4b18-ba24-d5b3f03322fc</id>
-    <title>Nike falls to 13-year low. Analysts say the selling isn't over yet</title>
+    <id>96c0a120-9ae3-4454-9c71-c77dc45ec699</id>
+    <title>Stocks making the biggest moves premarket: Nike, ON Semiconductor, Synaptics, Vylor &amp; more</title>
     <updated>2026-10-02T12:45:00+00:00</updated>
-    <link href="https://www.cnbc.com/2026/10/02/nike-falls-to-13-year-low-analysts-say-the-selling-isnt-over-yet.html"/>
+    <link href="https://www.cnbc.com/2026/10/02/stocks-making-the-biggest-moves-premarket-nike-on-semiconductor-synaptics-vylor-more.html"/>
     <summary>Brands: Nike | Categories: Social | Source: cnbc.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="social" label="Social"/>
@@ -4835,16 +4835,6 @@
     <published>2026-10-02T14:15:00+00:00</published>
   </entry>
   <entry>
-    <id>cb3881af-977a-4984-a312-e04d3b37e9c8</id>
-    <title>Nike plans job cuts and $2.5-billion overhaul as sales slump</title>
-    <updated>2026-10-02T15:00:00+00:00</updated>
-    <link href="https://www.latimes.com/business/story/2026-10-02/nike-shares-hit-lowest-level-since-2013-as-turnaround-falters"/>
-    <summary>Brands: Nike | Categories: Social | Source: latimes.com</summary>
-    <category term="Nike" label="Nike"/>
-    <category term="social" label="Social"/>
-    <published>2026-10-02T15:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>1eb30b20-0cfb-4aca-94e9-bbd32945b20e</id>
     <title>With Nike's Dividend Approaching 5%, Can Caitlin Clark Save The Company, Like Michael Jordan Did A Generation Ago?</title>
     <updated>2026-10-02T15:00:00+00:00</updated>
@@ -4855,14 +4845,14 @@
     <published>2026-10-02T15:00:00+00:00</published>
   </entry>
   <entry>
-    <id>d5b7b2f4-0bc1-414a-b643-addbca8c7daa</id>
-    <title>Nike faces more job cuts as sales slump deepens and China woes mount - with layoffs set to begin next year</title>
-    <updated>2026-10-02T15:45:00+00:00</updated>
-    <link href="https://www.dailymail.com/yourmoney/article-16177813/nike-job-cuts-sales-slump-china.html"/>
-    <summary>Brands: Nike | Categories: Social | Source: dailymail.com</summary>
+    <id>cb3881af-977a-4984-a312-e04d3b37e9c8</id>
+    <title>Nike plans job cuts and $2.5-billion overhaul as sales slump</title>
+    <updated>2026-10-02T15:00:00+00:00</updated>
+    <link href="https://www.latimes.com/business/story/2026-10-02/nike-shares-hit-lowest-level-since-2013-as-turnaround-falters"/>
+    <summary>Brands: Nike | Categories: Social | Source: latimes.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="social" label="Social"/>
-    <published>2026-10-02T15:45:00+00:00</published>
+    <published>2026-10-02T15:00:00+00:00</published>
   </entry>
   <entry>
     <id>ad1b2643-e029-4758-98d8-2333fc0af4b7</id>
@@ -4875,14 +4865,14 @@
     <published>2026-10-02T15:45:00+00:00</published>
   </entry>
   <entry>
-    <id>a2add453-e3b4-4187-a8e9-051e3020cfed</id>
-    <title>Nike shares tumble 6% on dismal revenue forecast, layoff plans</title>
-    <updated>2026-10-02T16:30:00+00:00</updated>
-    <link href="https://nypost.com/2026/10/02/business/nike-shares-tumble-6-on-dismal-revenue-forecast-layoff-plans/"/>
-    <summary>Brands: Nike | Categories: Social | Source: nypost.com</summary>
+    <id>d5b7b2f4-0bc1-414a-b643-addbca8c7daa</id>
+    <title>Nike faces more job cuts as sales slump deepens and China woes mount - with layoffs set to begin next year</title>
+    <updated>2026-10-02T15:45:00+00:00</updated>
+    <link href="https://www.dailymail.com/yourmoney/article-16177813/nike-job-cuts-sales-slump-china.html"/>
+    <summary>Brands: Nike | Categories: Social | Source: dailymail.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="social" label="Social"/>
-    <published>2026-10-02T16:30:00+00:00</published>
+    <published>2026-10-02T15:45:00+00:00</published>
   </entry>
   <entry>
     <id>b53364d6-e4f1-4bde-8657-5c9ff20d14d6</id>
@@ -4900,6 +4890,16 @@
     <updated>2026-10-02T16:30:00+00:00</updated>
     <link href="https://www.manilatimes.net/2026/10/03/business/foreign-business/nike-plans-job-cuts-forecasts-lower-sales/2438076"/>
     <summary>Brands: Nike | Categories: Social | Source: manilatimes.net</summary>
+    <category term="Nike" label="Nike"/>
+    <category term="social" label="Social"/>
+    <published>2026-10-02T16:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>a2add453-e3b4-4187-a8e9-051e3020cfed</id>
+    <title>Nike shares tumble 6% on dismal revenue forecast, layoff plans</title>
+    <updated>2026-10-02T16:30:00+00:00</updated>
+    <link href="https://nypost.com/2026/10/02/business/nike-shares-tumble-6-on-dismal-revenue-forecast-layoff-plans/"/>
+    <summary>Brands: Nike | Categories: Social | Source: nypost.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="social" label="Social"/>
     <published>2026-10-02T16:30:00+00:00</published>
@@ -5229,6 +5229,16 @@
     <published>2026-10-05T19:15:00+00:00</published>
   </entry>
   <entry>
+    <id>ecb6ec73-6537-41df-8171-91e9e9e92149</id>
+    <title>Review: Mt. Joy brings music, memory and a message to TD Garden</title>
+    <updated>2026-10-05T22:30:00+00:00</updated>
+    <link href="https://huntnewsnu.com/94070/lifestyle/mt-joy-at-td-garden/"/>
+    <summary>Brands: New Balance | Categories: Social | Source: huntnewsnu.com</summary>
+    <category term="New Balance" label="New Balance"/>
+    <category term="social" label="Social"/>
+    <published>2026-10-05T22:30:00+00:00</published>
+  </entry>
+  <entry>
     <id>572ade5f-cbeb-41cd-9435-bbb995f3abaa</id>
     <title>Nike allegedly fires worker her first day back from FMLA leave</title>
     <updated>2026-10-05T22:30:00+00:00</updated>
@@ -5236,16 +5246,6 @@
     <summary>Brands: Nike | Categories: Governance, Social | Source: hcamag.com</summary>
     <category term="Nike" label="Nike"/>
     <category term="governance" label="Governance"/>
-    <category term="social" label="Social"/>
-    <published>2026-10-05T22:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>ecb6ec73-6537-41df-8171-91e9e9e92149</id>
-    <title>Review: Mt. Joy brings music, memory and a message to TD Garden</title>
-    <updated>2026-10-05T22:30:00+00:00</updated>
-    <link href="https://huntnewsnu.com/94070/lifestyle/mt-joy-at-td-garden/"/>
-    <summary>Brands: New Balance | Categories: Social | Source: huntnewsnu.com</summary>
-    <category term="New Balance" label="New Balance"/>
     <category term="social" label="Social"/>
     <published>2026-10-05T22:30:00+00:00</published>
   </entry>
@@ -5307,8 +5307,8 @@
     <link href="https://fortune.com/2026/10/06/patagonia-voting-incentive-midterms/"/>
     <summary>Brands: Patagonia | Categories: Environmental, Social | Source: fortune.com</summary>
     <category term="Patagonia" label="Patagonia"/>
-    <category term="social" label="Social"/>
     <category term="environmental" label="Environmental"/>
+    <category term="social" label="Social"/>
     <published>2026-10-06T19:00:00+00:00</published>
   </entry>
   <entry>
@@ -5532,9 +5532,9 @@
     <link href="https://www.popsci.com/gear/patagonia-worn-wear-used-outdoor-gear/"/>
     <summary>Brands: Patagonia | Categories: Digital Transformation, Environmental, Social | Source: popsci.com</summary>
     <category term="Patagonia" label="Patagonia"/>
+    <category term="environmental" label="Environmental"/>
     <category term="digital_transformation" label="Digital Transformation"/>
     <category term="social" label="Social"/>
-    <category term="environmental" label="Environmental"/>
     <published>2026-10-14T13:45:00+00:00</published>
   </entry>
   <entry>
@@ -5724,8 +5724,8 @@
     <link href="https://www.click2houston.com/news/local/2026/10/22/texas-ag-paxton-reaches-settlement-with-lululemon-over-forever-chemicals-in-activewear-2/"/>
     <summary>Brands: Lululemon | Categories: Environmental, Governance | Source: click2houston.com</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-10-22T20:15:00+00:00</published>
   </entry>
   <entry>
@@ -5956,8 +5956,8 @@
     <link href="https://www.webwire.com/ViewPressRel.asp?aId=363454"/>
     <summary>Brands: Patagonia | Categories: Environmental, Social | Source: webwire.com</summary>
     <category term="Patagonia" label="Patagonia"/>
-    <category term="social" label="Social"/>
     <category term="environmental" label="Environmental"/>
+    <category term="social" label="Social"/>
     <published>2026-10-28T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -6142,16 +6142,6 @@
     <published>2026-11-04T11:15:00+00:00</published>
   </entry>
   <entry>
-    <id>8ba7ff31-de11-4c54-9b41-846160e0f3ee</id>
-    <title>Google the latest tech company to expand shopping through AI agents in Canada</title>
-    <updated>2026-11-04T12:30:00+00:00</updated>
-    <link href="https://www.theglobeandmail.com/business/article-google-gemini-ai-shopping-instant-checkout-feature/"/>
-    <summary>Brands: Lululemon | Categories: Digital Transformation | Source: theglobeandmail.com</summary>
-    <category term="Lululemon" label="Lululemon"/>
-    <category term="digital_transformation" label="Digital Transformation"/>
-    <published>2026-11-04T12:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>f09fa880-68be-49ad-a551-d8255313b0f3</id>
     <title>LULU Shareholder Notice - Shareholder Rights Law Firm Robbins LLP Reminds Investors of the Class Action Lawsuit Against Lululemon Athletica Inc.</title>
     <updated>2026-11-04T12:30:00+00:00</updated>
@@ -6159,6 +6149,16 @@
     <summary>Brands: Lululemon | Categories: Governance | Source: prnewswire.com</summary>
     <category term="Lululemon" label="Lululemon"/>
     <category term="governance" label="Governance"/>
+    <published>2026-11-04T12:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>8ba7ff31-de11-4c54-9b41-846160e0f3ee</id>
+    <title>Google the latest tech company to expand shopping through AI agents in Canada</title>
+    <updated>2026-11-04T12:30:00+00:00</updated>
+    <link href="https://www.theglobeandmail.com/business/article-google-gemini-ai-shopping-instant-checkout-feature/"/>
+    <summary>Brands: Lululemon | Categories: Digital Transformation | Source: theglobeandmail.com</summary>
+    <category term="Lululemon" label="Lululemon"/>
+    <category term="digital_transformation" label="Digital Transformation"/>
     <published>2026-11-04T12:30:00+00:00</published>
   </entry>
   <entry>
@@ -6547,10 +6547,10 @@
     <updated>2026-11-16T19:00:00+00:00</updated>
     <link href="https://wwd.com/sourcing-journal/industry-news/ipe-2026-citi-cati-fashion-supply-chain-transparency-emissions-1239416176/"/>
     <summary>Brands: Adidas, Anta | Categories: Environmental, Governance | Source: wwd.com</summary>
-    <category term="Adidas" label="Adidas"/>
     <category term="Anta" label="Anta"/>
-    <category term="governance" label="Governance"/>
+    <category term="Adidas" label="Adidas"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-11-16T19:00:00+00:00</published>
   </entry>
   <entry>
@@ -6912,9 +6912,9 @@
     <link href="https://www.3blmedia.com/news/lululemon-using-higg-fem-collect-verified-facility-level-data-scale"/>
     <summary>Brands: Lululemon | Categories: Digital Transformation, Environmental, Governance | Source: 3blmedia.com</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
-    <category term="digital_transformation" label="Digital Transformation"/>
     <category term="environmental" label="Environmental"/>
+    <category term="digital_transformation" label="Digital Transformation"/>
+    <category term="governance" label="Governance"/>
     <published>2026-11-27T15:00:00+00:00</published>
   </entry>
   <entry>
@@ -6924,9 +6924,9 @@
     <link href="https://www.finanznachrichten.de/nachrichten-2026-11/70247702-cascale-lululemon-using-higg-fem-to-collect-verified-facility-level-data-at-scale-200.htm"/>
     <summary>Brands: Lululemon | Categories: Digital Transformation, Environmental, Governance | Source: finanznachrichten.de</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
-    <category term="digital_transformation" label="Digital Transformation"/>
     <category term="environmental" label="Environmental"/>
+    <category term="digital_transformation" label="Digital Transformation"/>
+    <category term="governance" label="Governance"/>
     <published>2026-11-27T15:15:00+00:00</published>
   </entry>
   <entry>
@@ -7156,8 +7156,8 @@
     <link href="https://www.webwire.com/ViewPressRel.asp?aId=365098"/>
     <summary>Brands: ASICS | Categories: Environmental, Governance | Source: webwire.com</summary>
     <category term="ASICS" label="ASICS"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-12-04T16:45:00+00:00</published>
   </entry>
   <entry>
@@ -7187,8 +7187,8 @@
     <link href="https://wwd.com/sourcing-journal/sustainability/kantamanto-market-textile-waste-apparel-recovery-coalition-1239479795/"/>
     <summary>Brands: Adidas | Categories: Environmental, Social | Source: wwd.com</summary>
     <category term="Adidas" label="Adidas"/>
-    <category term="social" label="Social"/>
     <category term="environmental" label="Environmental"/>
+    <category term="social" label="Social"/>
     <published>2026-12-04T21:15:00+00:00</published>
   </entry>
   <entry>
@@ -7232,16 +7232,6 @@
     <published>2026-12-08T10:45:00+00:00</published>
   </entry>
   <entry>
-    <id>58da8c50-0600-4946-8cf2-94891ad66e87</id>
-    <title>LULU Securities Alert: Lululemon Stock Dropped 17% after Growth Issues Revealed Triggering Securities Fraud Class Action</title>
-    <updated>2026-12-08T11:15:00+00:00</updated>
-    <link href="https://www.prnewswire.com/news-releases/lulu-securities-alert-lululemon-stock-dropped-17-after-growth-issues-revealed-triggering-securities-fraud-class-action-302959835.html"/>
-    <summary>Brands: Lululemon | Categories: Governance | Source: prnewswire.com</summary>
-    <category term="Lululemon" label="Lululemon"/>
-    <category term="governance" label="Governance"/>
-    <published>2026-12-08T11:15:00+00:00</published>
-  </entry>
-  <entry>
     <id>82186696-9330-4621-a69d-70fa4590b208</id>
     <title>QOC and Nike announce 10-year partnership | The Peninsula Qatar</title>
     <updated>2026-12-08T11:15:00+00:00</updated>
@@ -7252,14 +7242,14 @@
     <published>2026-12-08T11:15:00+00:00</published>
   </entry>
   <entry>
-    <id>3cb9a2a1-2f53-4261-8a39-d28389083825</id>
-    <title>Lululemon to Phase Out Footwear in New CEO's First Major Shift</title>
-    <updated>2026-12-08T19:15:00+00:00</updated>
-    <link href="https://www.livemint.com/companies/lululemon-to-phase-out-footwear-in-new-ceo-s-first-major-shift-11796754976133.html"/>
-    <summary>Brands: Lululemon | Categories: Social | Source: livemint.com</summary>
+    <id>58da8c50-0600-4946-8cf2-94891ad66e87</id>
+    <title>LULU Securities Alert: Lululemon Stock Dropped 17% after Growth Issues Revealed Triggering Securities Fraud Class Action</title>
+    <updated>2026-12-08T11:15:00+00:00</updated>
+    <link href="https://www.prnewswire.com/news-releases/lulu-securities-alert-lululemon-stock-dropped-17-after-growth-issues-revealed-triggering-securities-fraud-class-action-302959835.html"/>
+    <summary>Brands: Lululemon | Categories: Governance | Source: prnewswire.com</summary>
     <category term="Lululemon" label="Lululemon"/>
-    <category term="social" label="Social"/>
-    <published>2026-12-08T19:15:00+00:00</published>
+    <category term="governance" label="Governance"/>
+    <published>2026-12-08T11:15:00+00:00</published>
   </entry>
   <entry>
     <id>8ba683fa-6114-4379-b135-40848ece1489</id>
@@ -7267,6 +7257,16 @@
     <updated>2026-12-08T19:15:00+00:00</updated>
     <link href="https://seekingalpha.com/news/4680471-lululemon-retreats-from-shoes-as-new-ceo-refocuses-business-priorities"/>
     <summary>Brands: Lululemon | Categories: Social | Source: seekingalpha.com</summary>
+    <category term="Lululemon" label="Lululemon"/>
+    <category term="social" label="Social"/>
+    <published>2026-12-08T19:15:00+00:00</published>
+  </entry>
+  <entry>
+    <id>3cb9a2a1-2f53-4261-8a39-d28389083825</id>
+    <title>Lululemon to Phase Out Footwear in New CEO's First Major Shift</title>
+    <updated>2026-12-08T19:15:00+00:00</updated>
+    <link href="https://www.livemint.com/companies/lululemon-to-phase-out-footwear-in-new-ceo-s-first-major-shift-11796754976133.html"/>
+    <summary>Brands: Lululemon | Categories: Social | Source: livemint.com</summary>
     <category term="Lululemon" label="Lululemon"/>
     <category term="social" label="Social"/>
     <published>2026-12-08T19:15:00+00:00</published>
@@ -7373,20 +7373,20 @@
     <published>2026-12-09T15:30:00+00:00</published>
   </entry>
   <entry>
-    <id>fba05d89-2b08-4ed7-b9cb-479e20ea07ba</id>
-    <title>Lululemon To Exit Footwear, Citing Sales Drop And Restructuring | Newstalk 1400, 104.5, and 105.9 WJMX</title>
+    <id>7bccf37f-79bd-4ef6-8301-916be71eb7f4</id>
+    <title>Lululemon To Exit Footwear, Citing Sales Drop And Restructuring</title>
     <updated>2026-12-09T19:30:00+00:00</updated>
-    <link href="https://newstalk1400online.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring/"/>
+    <link href="https://kxic.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring/"/>
     <summary>Brands: Lululemon | Categories: Social | Source: iheart.com</summary>
     <category term="Lululemon" label="Lululemon"/>
     <category term="social" label="Social"/>
     <published>2026-12-09T19:30:00+00:00</published>
   </entry>
   <entry>
-    <id>7bccf37f-79bd-4ef6-8301-916be71eb7f4</id>
-    <title>Lululemon To Exit Footwear, Citing Sales Drop And Restructuring</title>
+    <id>fba05d89-2b08-4ed7-b9cb-479e20ea07ba</id>
+    <title>Lululemon To Exit Footwear, Citing Sales Drop And Restructuring | Newstalk 1400, 104.5, and 105.9 WJMX</title>
     <updated>2026-12-09T19:30:00+00:00</updated>
-    <link href="https://kxic.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring/"/>
+    <link href="https://newstalk1400online.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring/"/>
     <summary>Brands: Lululemon | Categories: Social | Source: iheart.com</summary>
     <category term="Lululemon" label="Lululemon"/>
     <category term="social" label="Social"/>
@@ -7493,21 +7493,21 @@
     <published>2026-12-09T23:15:00+00:00</published>
   </entry>
   <entry>
-    <id>8a8c7d0d-eb49-4f39-8170-1a68f0da84d2</id>
-    <title>Lululemon To Exit Footwear, Citing Sales Drop And Restructuring | 100.1 FM // Mega 100 Stockton</title>
-    <updated>2026-12-09T23:45:00+00:00</updated>
-    <link href="https://mega100fm.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring/"/>
-    <summary>Brands: Lululemon | Categories: Social | Source: iheart.com</summary>
-    <category term="Lululemon" label="Lululemon"/>
-    <category term="social" label="Social"/>
-    <published>2026-12-09T23:45:00+00:00</published>
-  </entry>
-  <entry>
     <id>676fc295-5b49-47da-a60a-2dac23226ad6</id>
     <title>Lululemon to stop selling shoes and lay off footwear workers</title>
     <updated>2026-12-09T23:45:00+00:00</updated>
     <link href="https://www.fox29.com/news/lululemon-stop-selling-shoes-lay-off-footwear-workers"/>
     <summary>Brands: Lululemon | Categories: Social | Source: fox29.com</summary>
+    <category term="Lululemon" label="Lululemon"/>
+    <category term="social" label="Social"/>
+    <published>2026-12-09T23:45:00+00:00</published>
+  </entry>
+  <entry>
+    <id>8a8c7d0d-eb49-4f39-8170-1a68f0da84d2</id>
+    <title>Lululemon To Exit Footwear, Citing Sales Drop And Restructuring | 100.1 FM // Mega 100 Stockton</title>
+    <updated>2026-12-09T23:45:00+00:00</updated>
+    <link href="https://mega100fm.iheart.com/content/2026-12-09-lululemon-to-exit-footwear-citing-sales-drop-and-restructuring/"/>
+    <summary>Brands: Lululemon | Categories: Social | Source: iheart.com</summary>
     <category term="Lululemon" label="Lululemon"/>
     <category term="social" label="Social"/>
     <published>2026-12-09T23:45:00+00:00</published>
@@ -7659,8 +7659,8 @@
     <link href="https://www.insidephilanthropy.com/home/whats-up-with-patagonias-giving-tariff-woes-new-leader"/>
     <summary>Brands: Patagonia | Categories: Environmental, Governance | Source: insidephilanthropy.com</summary>
     <category term="Patagonia" label="Patagonia"/>
-    <category term="governance" label="Governance"/>
     <category term="environmental" label="Environmental"/>
+    <category term="governance" label="Governance"/>
     <published>2026-12-11T23:45:00+00:00</published>
   </entry>
   <entry>
@@ -7740,8 +7740,8 @@
     <link href="https://oregonbusiness.com/nike-grind-supports-big-energy-room-at-dougy-center-wests-malcolms-house/"/>
     <summary>Brands: Nike | Categories: Environmental, Social | Source: oregonbusiness.com</summary>
     <category term="Nike" label="Nike"/>
-    <category term="social" label="Social"/>
     <category term="environmental" label="Environmental"/>
+    <category term="social" label="Social"/>
     <published>2026-12-15T22:30:00+00:00</published>
   </entry>
   <entry>
@@ -8016,20 +8016,20 @@
     <published>2026-12-20T14:45:00+00:00</published>
   </entry>
   <entry>
-    <id>39ab6db9-1a16-456d-8164-e21b89881c16</id>
-    <title>lululemon athletica inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights</title>
+    <id>49baeb0a-0b82-41e3-b769-006c724fbfa4</id>
+    <title>LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit with SBS Law</title>
     <updated>2026-12-21T07:00:00+00:00</updated>
-    <link href="https://www.prnewswire.com/news-releases/lululemon-athletica-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--lulu-302972456.html"/>
+    <link href="https://www.prnewswire.com/news-releases/lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-with-sbs-law-302972424.html"/>
     <summary>Brands: Lululemon | Categories: Governance | Source: prnewswire.com</summary>
     <category term="Lululemon" label="Lululemon"/>
     <category term="governance" label="Governance"/>
     <published>2026-12-21T07:00:00+00:00</published>
   </entry>
   <entry>
-    <id>49baeb0a-0b82-41e3-b769-006c724fbfa4</id>
-    <title>LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit with SBS Law</title>
+    <id>39ab6db9-1a16-456d-8164-e21b89881c16</id>
+    <title>lululemon athletica inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights</title>
     <updated>2026-12-21T07:00:00+00:00</updated>
-    <link href="https://www.prnewswire.com/news-releases/lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-with-sbs-law-302972424.html"/>
+    <link href="https://www.prnewswire.com/news-releases/lululemon-athletica-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--lulu-302972456.html"/>
     <summary>Brands: Lululemon | Categories: Governance | Source: prnewswire.com</summary>
     <category term="Lululemon" label="Lululemon"/>
     <category term="governance" label="Governance"/>
