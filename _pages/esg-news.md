@@ -273,7 +273,12 @@ enable_math: false
                   {% if bd.evidence.size > 0 %}
                   <div class="evidence-brand mb-3">
                     <strong>{{ bd.brand }}</strong>
-                    {% for ev in bd.evidence limit:3 %}
+                    {% comment %}
+                      No limit here (#194): the feed export already caps evidence at 3 per
+                      category and lists the categories in turn, so a limit across them hid
+                      every excerpt of a category listed after the first 3.
+                    {% endcomment %}
+                    {% for ev in bd.evidence %}
                     <div class="evidence-item mt-2">
                       <div class="evidence-category">
                         <span class="badge bg-light text-dark">{{ ev.category | replace: '_', ' ' | capitalize }}</span>
